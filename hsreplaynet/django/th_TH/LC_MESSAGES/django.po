@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: hsreplaynet\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 01:40+0000\n"
-"PO-Revision-Date: 2026-12-02 15:40\n"
+"POT-Creation-Date: 2026-12-03 01:40+0000\n"
+"PO-Revision-Date: 2026-12-03 03:40\n"
 "Last-Translator: \n"
 "Language-Team: Thai\n"
 "Language: th_TH\n"
@@ -109,57 +109,57 @@ msgstr ""
 msgid "Code has been applied to your account."
 msgstr ""
 
-#: battlegrounds/models.py:201
+#: battlegrounds/models.py:203
 msgctxt "plural Battlegrounds minion type"
 msgid "Beasts"
 msgstr "สัตว์"
 
-#: battlegrounds/models.py:202
+#: battlegrounds/models.py:204
 msgctxt "plural Battlegrounds minion type"
 msgid "Dragons"
 msgstr "มังกร"
 
-#: battlegrounds/models.py:203
+#: battlegrounds/models.py:205
 msgctxt "plural Battlegrounds minion type"
 msgid "Demons"
 msgstr "ปีศาจ"
 
-#: battlegrounds/models.py:204
+#: battlegrounds/models.py:206
 msgctxt "plural Battlegrounds minion type"
 msgid "Elementals"
 msgstr "วิญญาณธาตุ"
 
-#: battlegrounds/models.py:205
+#: battlegrounds/models.py:207
 msgctxt "plural Battlegrounds minion type"
 msgid "Mechs"
 msgstr "เครื่องจักร"
 
-#: battlegrounds/models.py:206
+#: battlegrounds/models.py:208
 msgctxt "plural Battlegrounds minion type"
 msgid "Murlocs"
 msgstr "เมอร์ล็อค"
 
-#: battlegrounds/models.py:207
+#: battlegrounds/models.py:209
 msgctxt "plural Battlegrounds minion type"
 msgid "Naga"
 msgstr "นากา"
 
-#: battlegrounds/models.py:208
+#: battlegrounds/models.py:210
 msgctxt "plural Battlegrounds minion type"
 msgid "Pirates"
 msgstr "โจรสลัด"
 
-#: battlegrounds/models.py:209
+#: battlegrounds/models.py:211
 msgctxt "plural Battlegrounds minion type"
 msgid "Quilboar"
 msgstr "ควิลบอร์"
 
-#: battlegrounds/models.py:210
+#: battlegrounds/models.py:212
 msgctxt "plural Battlegrounds minion type"
 msgid "Undead"
 msgstr "อันเดด"
 
-#: battlegrounds/models.py:211
+#: battlegrounds/models.py:213
 msgctxt "plural Battlegrounds minion type"
 msgid "Aberrations"
 msgstr "อสูรวิปริต"
@@ -655,8 +655,8 @@ msgstr ""
 #: web/views/battlegrounds.py:790 web/views/battlegrounds.py:800
 #: web/views/battlegrounds.py:816 web/views/battlegrounds.py:889
 #: web/views/battlegrounds.py:1029 web/views/battlegrounds.py:1078
-#: web/views/battlegrounds.py:1130 web/views/battlegrounds.py:1328
-#: web/views/battlegrounds.py:1882
+#: web/views/battlegrounds.py:1130 web/views/battlegrounds.py:1331
+#: web/views/battlegrounds.py:1885
 msgid "Battlegrounds"
 msgstr ""
 
@@ -695,7 +695,7 @@ msgid "SALE!"
 msgstr "ลดราคา!"
 
 #: templates/navigation.html:132 web/views/battlegrounds.py:507
-#: web/views/battlegrounds.py:1891
+#: web/views/battlegrounds.py:1894
 msgid "Comps"
 msgstr "Comps"
 
@@ -703,7 +703,7 @@ msgstr "Comps"
 msgid "Trinkets"
 msgstr "เครื่องประดับ"
 
-#: templates/navigation.html:157 web/views/battlegrounds.py:1329
+#: templates/navigation.html:157 web/views/battlegrounds.py:1332
 msgid "Timewarp"
 msgstr "ไทม์วาร์ป"
 
@@ -1439,44 +1439,44 @@ msgstr ""
 msgid "No matching minion found."
 msgstr ""
 
-#: web/views/battlegrounds.py:1320
+#: web/views/battlegrounds.py:1323
 msgid "Battlegrounds Timewarped Cards"
 msgstr ""
 
-#: web/views/battlegrounds.py:1322
+#: web/views/battlegrounds.py:1325
 msgid "Explore the Minions, Spells & Hero Powers available in each of the Timewarped Tavern shops"
 msgstr ""
 
-#: web/views/battlegrounds.py:1703
+#: web/views/battlegrounds.py:1706
 msgid "Battlegrounds Compositions"
 msgstr ""
 
-#: web/views/battlegrounds.py:1709 web/views/battlegrounds.py:1739
+#: web/views/battlegrounds.py:1712 web/views/battlegrounds.py:1742
 msgid "Battlegrounds Composition"
 msgstr ""
 
-#: web/views/battlegrounds.py:1732
+#: web/views/battlegrounds.py:1735
 msgid "No matching live or lingering composition found."
 msgstr ""
 
-#: web/views/battlegrounds.py:1734
+#: web/views/battlegrounds.py:1737
 msgid "No matching composition found."
 msgstr ""
 
-#: web/views/battlegrounds.py:1832
+#: web/views/battlegrounds.py:1835
 msgid "Battlegrounds Comp"
 msgstr ""
 
-#: web/views/battlegrounds.py:1851
+#: web/views/battlegrounds.py:1854
 msgid "No matching comp found."
 msgstr ""
 
-#: web/views/battlegrounds.py:1866
+#: web/views/battlegrounds.py:1869
 #, python-brace-format
 msgid "Season {season} Battlegrounds Comp"
 msgstr ""
 
-#: web/views/battlegrounds.py:1954
+#: web/views/battlegrounds.py:1957
 msgid "My Battlegrounds Stats"
 msgstr ""
 

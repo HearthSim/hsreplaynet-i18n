@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: hsreplaynet\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 01:40+0000\n"
-"PO-Revision-Date: 2026-12-02 15:40\n"
+"POT-Creation-Date: 2026-12-03 01:40+0000\n"
+"PO-Revision-Date: 2026-12-03 03:40\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
 "Language: zh_CN\n"
@@ -109,57 +109,57 @@ msgstr "您已经将此激活码应用到您的账号。"
 msgid "Code has been applied to your account."
 msgstr "激活码使用成功。"
 
-#: battlegrounds/models.py:201
+#: battlegrounds/models.py:203
 msgctxt "plural Battlegrounds minion type"
 msgid "Beasts"
 msgstr "野兽"
 
-#: battlegrounds/models.py:202
+#: battlegrounds/models.py:204
 msgctxt "plural Battlegrounds minion type"
 msgid "Dragons"
 msgstr "龙"
 
-#: battlegrounds/models.py:203
+#: battlegrounds/models.py:205
 msgctxt "plural Battlegrounds minion type"
 msgid "Demons"
 msgstr "恶魔"
 
-#: battlegrounds/models.py:204
+#: battlegrounds/models.py:206
 msgctxt "plural Battlegrounds minion type"
 msgid "Elementals"
 msgstr "元素"
 
-#: battlegrounds/models.py:205
+#: battlegrounds/models.py:207
 msgctxt "plural Battlegrounds minion type"
 msgid "Mechs"
 msgstr "机械"
 
-#: battlegrounds/models.py:206
+#: battlegrounds/models.py:208
 msgctxt "plural Battlegrounds minion type"
 msgid "Murlocs"
 msgstr "鱼人"
 
-#: battlegrounds/models.py:207
+#: battlegrounds/models.py:209
 msgctxt "plural Battlegrounds minion type"
 msgid "Naga"
 msgstr "纳迦"
 
-#: battlegrounds/models.py:208
+#: battlegrounds/models.py:210
 msgctxt "plural Battlegrounds minion type"
 msgid "Pirates"
 msgstr "海盗"
 
-#: battlegrounds/models.py:209
+#: battlegrounds/models.py:211
 msgctxt "plural Battlegrounds minion type"
 msgid "Quilboar"
 msgstr "野猪人"
 
-#: battlegrounds/models.py:210
+#: battlegrounds/models.py:212
 msgctxt "plural Battlegrounds minion type"
 msgid "Undead"
 msgstr "亡灵"
 
-#: battlegrounds/models.py:211
+#: battlegrounds/models.py:213
 msgctxt "plural Battlegrounds minion type"
 msgid "Aberrations"
 msgstr "畸变怪"
@@ -667,8 +667,8 @@ msgstr "切换导航"
 #: web/views/battlegrounds.py:790 web/views/battlegrounds.py:800
 #: web/views/battlegrounds.py:816 web/views/battlegrounds.py:889
 #: web/views/battlegrounds.py:1029 web/views/battlegrounds.py:1078
-#: web/views/battlegrounds.py:1130 web/views/battlegrounds.py:1328
-#: web/views/battlegrounds.py:1882
+#: web/views/battlegrounds.py:1130 web/views/battlegrounds.py:1331
+#: web/views/battlegrounds.py:1885
 msgid "Battlegrounds"
 msgstr "酒馆战棋"
 
@@ -707,7 +707,7 @@ msgid "SALE!"
 msgstr "促销！"
 
 #: templates/navigation.html:132 web/views/battlegrounds.py:507
-#: web/views/battlegrounds.py:1891
+#: web/views/battlegrounds.py:1894
 msgid "Comps"
 msgstr "流派"
 
@@ -715,7 +715,7 @@ msgstr "流派"
 msgid "Trinkets"
 msgstr "饰品"
 
-#: templates/navigation.html:157 web/views/battlegrounds.py:1329
+#: templates/navigation.html:157 web/views/battlegrounds.py:1332
 msgid "Timewarp"
 msgstr "时空扭曲"
 
@@ -1451,44 +1451,44 @@ msgstr "酒馆战棋随从"
 msgid "No matching minion found."
 msgstr "未找到匹配的随从。"
 
-#: web/views/battlegrounds.py:1320
+#: web/views/battlegrounds.py:1323
 msgid "Battlegrounds Timewarped Cards"
 msgstr "酒馆战棋时空扭曲卡牌"
 
-#: web/views/battlegrounds.py:1322
+#: web/views/battlegrounds.py:1325
 msgid "Explore the Minions, Spells & Hero Powers available in each of the Timewarped Tavern shops"
 msgstr "探索时空扭曲酒馆商店中可用的随从、法术与英雄技能"
 
-#: web/views/battlegrounds.py:1703
+#: web/views/battlegrounds.py:1706
 msgid "Battlegrounds Compositions"
 msgstr "酒馆战棋流派"
 
-#: web/views/battlegrounds.py:1709 web/views/battlegrounds.py:1739
+#: web/views/battlegrounds.py:1712 web/views/battlegrounds.py:1742
 msgid "Battlegrounds Composition"
 msgstr "酒馆战棋流派"
 
-#: web/views/battlegrounds.py:1732
+#: web/views/battlegrounds.py:1735
 msgid "No matching live or lingering composition found."
 msgstr "没有找到匹配的流派。"
 
-#: web/views/battlegrounds.py:1734
+#: web/views/battlegrounds.py:1737
 msgid "No matching composition found."
 msgstr "没有找到对应的流派。"
 
-#: web/views/battlegrounds.py:1832
+#: web/views/battlegrounds.py:1835
 msgid "Battlegrounds Comp"
 msgstr "酒馆战棋流派"
 
-#: web/views/battlegrounds.py:1851
+#: web/views/battlegrounds.py:1854
 msgid "No matching comp found."
 msgstr "未找到匹配的流派。"
 
-#: web/views/battlegrounds.py:1866
+#: web/views/battlegrounds.py:1869
 #, python-brace-format
 msgid "Season {season} Battlegrounds Comp"
 msgstr "第{season}赛季的酒馆战棋流派"
 
-#: web/views/battlegrounds.py:1954
+#: web/views/battlegrounds.py:1957
 msgid "My Battlegrounds Stats"
 msgstr "我的酒馆战棋数据"
 
@@ -1802,25 +1802,25 @@ msgstr "我的数据"
 
 #: web/views/streamers.py:43
 msgid "Hearthstone Streamer Decks"
-msgstr ""
+msgstr "炉石传说主播套牌"
 
 #: web/views/streamers.py:48
 msgid "See which Hearthstone decks Twitch streamers are actually playing, with each streamer's win/loss record, the ranks they hit and when they last played."
-msgstr ""
+msgstr "查看 Twitch 主播实际使用的炉石套牌，以及每位主播的胜负记录、达到过的段位和最近游玩时间。"
 
 #: web/views/streamers.py:57 web/views/streamers.py:150
 msgid "Streamer Decks"
-msgstr ""
+msgstr "主播套牌"
 
 #: web/views/streamers.py:110
 #, python-brace-format
 msgid "{name}'s Hearthstone Decks"
-msgstr ""
+msgstr "{name}的炉石套牌"
 
 #: web/views/streamers.py:117
 #, python-brace-format
 msgid "Every Hearthstone deck {name} has played on stream, with their win/loss record, the rank they reached and how recently they played each one."
-msgstr ""
+msgstr "{name} 在直播中使用过的所有炉石套牌，以及每套牌的胜负记录、达到的段位和最近游玩时间。"
 
 #: web/views/tournaments.py:29
 msgid "Browse the decks the players brought to the tournament."
