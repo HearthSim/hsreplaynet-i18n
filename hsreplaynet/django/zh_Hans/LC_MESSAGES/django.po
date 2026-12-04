@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: hsreplaynet\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-03 01:40+0000\n"
-"PO-Revision-Date: 2026-12-03 15:40\n"
+"POT-Creation-Date: 2026-12-04 01:40+0000\n"
+"PO-Revision-Date: 2026-12-04 03:40\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
 "Language: zh_CN\n"
@@ -567,7 +567,7 @@ msgstr "标准模式套牌"
 msgid "Meta Tier List"
 msgstr "环境梯队表"
 
-#: templates/footer.html:72 web/views/arenasmith.py:13
+#: templates/footer.html:72 web/views/arenasmith.py:15
 msgid "Arenasmith"
 msgstr "Arenasmith"
 
@@ -1051,87 +1051,95 @@ msgstr "炉石传说竞技模式{class}指南"
 msgid "Explore the %s class card ratings, legendary groups and winning decks to earn the crowd's favor in the Hearthstone Arena"
 msgstr "探索%s职业卡牌评分、传说团队与胜利套牌，在炉石传说竞技模式获得“人气大奖”"
 
-#: web/views/arenasmith.py:9
+#: web/views/arenasmith.py:11
 msgid "Pick the strongest cards in Arena with Arenasmith"
 msgstr "在竞技模式中使用 Arenasmith 选择最强的卡牌"
 
-#: web/views/arenasmith.py:17
+#: web/views/arenasmith.py:19
 msgid "What is Arenasmith?"
 msgstr "什么是 Arenasmith？"
 
-#: web/views/arenasmith.py:19
+#: web/views/arenasmith.py:21
 msgid "Arenasmith is a draft assistant for Hearthstone Arena and Underground Arena, built by the team behind HSReplay.net and Hearthstone Deck Tracker."
 msgstr "Arenasmith是一款用于炉石竞技模式和地下竞技场的选牌助手，由HSReplay.net和Hearthstone Deck Tracker团队打造。"
 
-#: web/views/arenasmith.py:25
+#: web/views/arenasmith.py:27
 msgid "What does Arenasmith do?"
 msgstr "Arenasmith 有什么功能？"
 
-#: web/views/arenasmith.py:27
+#: web/views/arenasmith.py:29
 msgid "Heroes and cards you are offered in a draft are automatically rated by Arenasmith based on their past in-game performance and your existing picks. It also shows card synergies, what other cards might be generated, and other helpful information."
 msgstr "Arenasmith将会根据英雄和卡牌的历史对局表现以及你当前的选牌，自动为每个选项评分。它还会展示卡牌之间的配合、可能生成的其他卡牌，以及其他实用信息。"
 
-#: web/views/arenasmith.py:34
+#: web/views/arenasmith.py:36
 msgid "How does Arenasmith calculate card ratings?"
 msgstr "Arenasmith是如何计算卡牌评分的？"
 
-#: web/views/arenasmith.py:36
+#: web/views/arenasmith.py:38
 msgid "The card ratings are calculated across hundreds of thousands of matches from other players, and then dynamically adjusted based on the cards you have already drafted. For example, if you have already picked cards that synergize well with an offered card, Arenasmith will show a better card rating than usual for that card."
 msgstr "卡牌评分基于其他玩家数十万场的对局数据，并且会根据你已选择的卡牌动态调整。例如，如果你已经选择了与候选卡牌具有良好配合效果的卡牌，Arenasmith 会为该卡牌显示高于常规的评分。"
 
-#: web/views/arenasmith.py:44
+#: web/views/arenasmith.py:46
 msgid "How do I access Arenasmith?"
 msgstr "我该如何使用Arenasmith？"
 
-#: web/views/arenasmith.py:46
+#: web/views/arenasmith.py:48
 msgid "Arenasmith is a Premium feature available in Hearthstone Deck Tracker. It will automatically appear on the Arena or Underground Arena screen before you start a new draft."
 msgstr "Arenasmith 是Hearthstone Deck Tracker中的会员功能。它将会在你开始竞技模式或地下竞技场之前自动显示。"
 
-#: web/views/arenasmith.py:52
+#: web/views/arenasmith.py:54
 msgid "Do I need to pay to use Arenasmith?"
 msgstr "使用 Arenasmith 是否需要付费？"
 
-#: web/views/arenasmith.py:54
+#: web/views/arenasmith.py:56
 msgid "As a subscriber to our Premium or Bundle subscription, you can use Arenasmith as often as you want in your drafts."
 msgstr "作为我们的高级会员或组合套餐订阅用户，您可以在您的选牌中随时使用 Arenasmith。"
 
-#: web/views/arenasmith.py:58
+#: web/views/arenasmith.py:60
 msgid "As a free user, you can trial Arenasmith for ten drafts, and then one draft that resets each week. You can see how many Arenasmith trials you have remaining on the Arena screen in Hearthstone."
 msgstr "您可以免费试用 Arenasmith 十次，之后每周重置一次。您可以在炉石传说的竞技模式界面查看剩余的 Arenasmith 试用次数。"
 
-#: web/views/arenasmith.py:64
+#: web/views/arenasmith.py:66
 msgid "Is Arenasmith available for both The Arena and Underground Arena?"
 msgstr "Arenasmith 是否同时适用于普通竞技模式和地下竞技场？"
 
-#: web/views/arenasmith.py:66
+#: web/views/arenasmith.py:68
 msgid "Yes! Arenasmith is available for all Arena drafts. As a free user, your number of trial drafts is shared across the two game modes."
 msgstr "是的！Arenasmith 适用于所有竞技模式选牌。作为免费用户，您的试用选牌次数在两种游戏模式之间共享。"
 
-#: web/views/arenasmith.py:71
+#: web/views/arenasmith.py:73
 msgid "How do I know if the Card Ratings are available for Arenasmith?"
 msgstr "我怎么知道Arenasmith的卡牌评分是否可用？"
 
-#: web/views/arenasmith.py:73
+#: web/views/arenasmith.py:75
 msgid "Arenasmith is usually available. If it isn't, there will be a message on the Arena screen in Hearthstone before you start a draft. If you decide to proceed anyway and are a free user, this will not use one of your free drafts."
 msgstr "Arenasmith 通常是可用的。如果暂时不可用，您会在开始选牌前，在炉石传说的竞技模式界面上看到提示信息。即使您作为免费用户选择继续，这也不会消耗您的试用次数。"
 
-#: web/views/arenasmith.py:81
+#: web/views/arenasmith.py:83
 msgid "How long after an expansion or Arena pool update do the Card Ratings update?"
 msgstr "在扩展包或竞技模式卡池更新后多久更新卡牌评分？"
 
-#: web/views/arenasmith.py:85
+#: web/views/arenasmith.py:87
 msgid "We're currently targeting ~24 hours to collect enough data to power new card ratings for that season, but this may speed up in future."
 msgstr "我们目前的目标是大约24小时收集足够的数据来为那个赛季提供新的卡牌评分，但这在未来可能会加快。"
 
-#: web/views/arenasmith.py:90
+#: web/views/arenasmith.py:92
 msgid "Is Arenasmith available for macOS?"
 msgstr "Arenasmith 有 macOS 版本吗？"
 
-#: web/views/arenasmith.py:92
+#: web/views/arenasmith.py:94
 msgid "Yes! Arenasmith is available for macOS through HSTracker."
 msgstr "是的！macOS 用户可以通过 HSTracker 使用 Arenasmith。"
 
 #: web/views/arenasmith.py:99
+msgid "Who writes the Arena guides for HSReplay?"
+msgstr ""
+
+#: web/views/arenasmith.py:101
+msgid "We are proud to partner with DoseofCoffee, a consistently top performing Arena player on the Hearthstone Underground Arena Leaderboards, to write all the class and top legendary guides for each Arena season."
+msgstr ""
+
+#: web/views/arenasmith.py:115
 msgid "Arenasmith - Draft Assistant for Hearthstone Arena"
 msgstr "Arenasmith - 炉石传说竞技模式选牌助手"
 

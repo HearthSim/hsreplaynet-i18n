@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: hsreplaynet\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-03 01:40+0000\n"
-"PO-Revision-Date: 2026-12-03 15:40\n"
+"POT-Creation-Date: 2026-12-04 01:40+0000\n"
+"PO-Revision-Date: 2026-12-04 03:40\n"
 "Last-Translator: \n"
 "Language-Team: German\n"
 "Language: de_DE\n"
@@ -565,7 +565,7 @@ msgstr "Standard-Decks"
 msgid "Meta Tier List"
 msgstr "Meta-Tier-Liste"
 
-#: templates/footer.html:72 web/views/arenasmith.py:13
+#: templates/footer.html:72 web/views/arenasmith.py:15
 msgid "Arenasmith"
 msgstr "Arenasmith"
 
@@ -1049,87 +1049,95 @@ msgstr ""
 msgid "Explore the %s class card ratings, legendary groups and winning decks to earn the crowd's favor in the Hearthstone Arena"
 msgstr ""
 
-#: web/views/arenasmith.py:9
+#: web/views/arenasmith.py:11
 msgid "Pick the strongest cards in Arena with Arenasmith"
 msgstr "Wähle mit Arenasmith die stärksten Karten in der Arena"
 
-#: web/views/arenasmith.py:17
+#: web/views/arenasmith.py:19
 msgid "What is Arenasmith?"
 msgstr "Was ist Arenasmith?"
 
-#: web/views/arenasmith.py:19
+#: web/views/arenasmith.py:21
 msgid "Arenasmith is a draft assistant for Hearthstone Arena and Underground Arena, built by the team behind HSReplay.net and Hearthstone Deck Tracker."
 msgstr "Arenasmith ist ein Draft-Assistent für die Hearthstone-Arena und den Untergrund, entwickelt vom Team hinter HSReplay.net und Hearthstone Deck Tracker."
 
-#: web/views/arenasmith.py:25
+#: web/views/arenasmith.py:27
 msgid "What does Arenasmith do?"
 msgstr "Was macht Arenasmith?"
 
-#: web/views/arenasmith.py:27
+#: web/views/arenasmith.py:29
 msgid "Heroes and cards you are offered in a draft are automatically rated by Arenasmith based on their past in-game performance and your existing picks. It also shows card synergies, what other cards might be generated, and other helpful information."
 msgstr "Helden und Karten, die dir im Draft angeboten werden, werden von Arenasmith automatisch bewertet, basierend darauf, wie sie in vergangenen Partien abgeschnitten haben und auf deinen bereits gewählten Karten. Es zeigt außerdem Kartensynergien an, welche anderen Karten generiert werden könnten, und weitere hilfreiche Informationen."
 
-#: web/views/arenasmith.py:34
+#: web/views/arenasmith.py:36
 msgid "How does Arenasmith calculate card ratings?"
 msgstr "Wie berechnet Arenasmith die Kartenbewertungen?"
 
-#: web/views/arenasmith.py:36
+#: web/views/arenasmith.py:38
 msgid "The card ratings are calculated across hundreds of thousands of matches from other players, and then dynamically adjusted based on the cards you have already drafted. For example, if you have already picked cards that synergize well with an offered card, Arenasmith will show a better card rating than usual for that card."
 msgstr "Die Kartenbewertungen werden anhand hunderttausender Partien anderer Spieler berechnet und dann dynamisch auf Grundlage der bereits gedrafteten Karten angepasst. Wenn du zum Beispiel bereits Karten ausgewählt hast, die gut mit einer angebotenen Karte zusammenspielen, zeigt Arenasmith für diese Karte eine bessere Kartenbewertung als üblich."
 
-#: web/views/arenasmith.py:44
+#: web/views/arenasmith.py:46
 msgid "How do I access Arenasmith?"
 msgstr "Wie kann ich auf Arenasmith zugreifen?"
 
-#: web/views/arenasmith.py:46
+#: web/views/arenasmith.py:48
 msgid "Arenasmith is a Premium feature available in Hearthstone Deck Tracker. It will automatically appear on the Arena or Underground Arena screen before you start a new draft."
 msgstr "Arenasmith ist eine Premium-Funktion, die im Hearthstone Deck Tracker verfügbar ist. Es erscheint automatisch im Arena- oder Untergrund-Bildschirm, bevor du einen neuen Draft startest."
 
-#: web/views/arenasmith.py:52
+#: web/views/arenasmith.py:54
 msgid "Do I need to pay to use Arenasmith?"
 msgstr "Ist die Benutzung von Arenasmith kostenpflichtig?"
 
-#: web/views/arenasmith.py:54
+#: web/views/arenasmith.py:56
 msgid "As a subscriber to our Premium or Bundle subscription, you can use Arenasmith as often as you want in your drafts."
 msgstr "Als Abonnent unseres Premium- oder Bundle-Abos kannst du Arenasmith in deinen Drafts so oft nutzen, wie du möchtest."
 
-#: web/views/arenasmith.py:58
+#: web/views/arenasmith.py:60
 msgid "As a free user, you can trial Arenasmith for ten drafts, and then one draft that resets each week. You can see how many Arenasmith trials you have remaining on the Arena screen in Hearthstone."
 msgstr "Als kostenloser Nutzer kannst du Arenasmith in zehn Drafts testen, danach in einem Draft, der jede Woche zurückgesetzt wird. Wie viele Arenasmith-Tests dir noch verbleiben, siehst du auf dem Arena-Bildschirm in Hearthstone."
 
-#: web/views/arenasmith.py:64
+#: web/views/arenasmith.py:66
 msgid "Is Arenasmith available for both The Arena and Underground Arena?"
 msgstr "Ist Arenasmith sowohl für die Arena als auch für den Untergrund verfügbar?"
 
-#: web/views/arenasmith.py:66
+#: web/views/arenasmith.py:68
 msgid "Yes! Arenasmith is available for all Arena drafts. As a free user, your number of trial drafts is shared across the two game modes."
 msgstr "Ja! Arenasmith ist für alle Arena-Drafts verfügbar. Als kostenloser Nutzer wird deine Anzahl an Test-Drafts zwischen beiden Spielmodi geteilt."
 
-#: web/views/arenasmith.py:71
+#: web/views/arenasmith.py:73
 msgid "How do I know if the Card Ratings are available for Arenasmith?"
 msgstr "Woran erkenne ich, ob die Kartenbewertungen für Arenasmith verfügbar sind?"
 
-#: web/views/arenasmith.py:73
+#: web/views/arenasmith.py:75
 msgid "Arenasmith is usually available. If it isn't, there will be a message on the Arena screen in Hearthstone before you start a draft. If you decide to proceed anyway and are a free user, this will not use one of your free drafts."
 msgstr "Arenasmith ist normalerweise verfügbar. Wenn nicht, erscheint eine Meldung auf dem Arena-Bildschirm in Hearthstone, bevor du einen Draft startest. Wenn du dich als kostenloser Nutzer dennoch entscheidest fortzufahren, verbraucht dies keinen deiner kostenlosen Drafts."
 
-#: web/views/arenasmith.py:81
+#: web/views/arenasmith.py:83
 msgid "How long after an expansion or Arena pool update do the Card Ratings update?"
 msgstr "Wie lange nach einer Erweiterung oder einem Update des Arena-Pools werden die Kartenbewertungen aktualisiert?"
 
-#: web/views/arenasmith.py:85
+#: web/views/arenasmith.py:87
 msgid "We're currently targeting ~24 hours to collect enough data to power new card ratings for that season, but this may speed up in future."
 msgstr "Wir peilen derzeit ~24 Stunden an, um genügend Daten zu sammeln, um neue Kartenbewertungen für die jeweilige Saison bereitzustellen, aber das könnte sich in Zukunft beschleunigen."
 
-#: web/views/arenasmith.py:90
+#: web/views/arenasmith.py:92
 msgid "Is Arenasmith available for macOS?"
 msgstr "Ist Arenasmith für macOS verfügbar?"
 
-#: web/views/arenasmith.py:92
+#: web/views/arenasmith.py:94
 msgid "Yes! Arenasmith is available for macOS through HSTracker."
 msgstr ""
 
 #: web/views/arenasmith.py:99
+msgid "Who writes the Arena guides for HSReplay?"
+msgstr ""
+
+#: web/views/arenasmith.py:101
+msgid "We are proud to partner with DoseofCoffee, a consistently top performing Arena player on the Hearthstone Underground Arena Leaderboards, to write all the class and top legendary guides for each Arena season."
+msgstr ""
+
+#: web/views/arenasmith.py:115
 msgid "Arenasmith - Draft Assistant for Hearthstone Arena"
 msgstr "Arenasmith - Draftassistent für Hearthstone Arena"
 
