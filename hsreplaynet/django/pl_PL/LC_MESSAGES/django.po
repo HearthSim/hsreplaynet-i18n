@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: hsreplaynet\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-04 01:40+0000\n"
-"PO-Revision-Date: 2026-12-04 03:40\n"
+"PO-Revision-Date: 2026-12-04 14:57\n"
 "Last-Translator: \n"
 "Language-Team: Polish\n"
 "Language: pl_PL\n"
@@ -1302,12 +1302,12 @@ msgstr ""
 
 #: web/views/battlegrounds.py:500
 msgid "Explore our Comps Tier List and learn which comp is the best - powered by JeefHS, Top BGs player."
-msgstr ""
+msgstr "Sprawdź naszą tier listę kompozycji i dowiedz się, która kompozycja jest najlepsza - we współpracy z JeefHS, czołowym graczem Ustawki."
 
 #: web/views/battlegrounds.py:515
 #, python-brace-format
 msgid "Battlegrounds Comps in Season {season}"
-msgstr ""
+msgstr "Ustawka: kompozycje w sezonie {season}"
 
 #: web/views/battlegrounds.py:613
 msgid "Explore our Battlegrounds Trinkets Tier List and learn which trinket is the best - powered by data from millions of games."

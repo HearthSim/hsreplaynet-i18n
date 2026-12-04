@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: hsreplaynet\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-04 01:40+0000\n"
-"PO-Revision-Date: 2026-12-04 03:40\n"
+"PO-Revision-Date: 2026-12-04 14:57\n"
 "Last-Translator: \n"
 "Language-Team: French\n"
 "Language: fr_FR\n"
@@ -1302,12 +1302,12 @@ msgstr "Explorez notre Tier List de héros de Champs de bataille et apprenez que
 
 #: web/views/battlegrounds.py:500
 msgid "Explore our Comps Tier List and learn which comp is the best - powered by JeefHS, Top BGs player."
-msgstr ""
+msgstr "Explorez notre Tier List des compos et découvrez quelle compo est la meilleure, grâce à JeefHS, joueur de haut niveau en Champs de bataille."
 
 #: web/views/battlegrounds.py:515
 #, python-brace-format
 msgid "Battlegrounds Comps in Season {season}"
-msgstr ""
+msgstr "Compos de Champs de bataille de la saison {season}"
 
 #: web/views/battlegrounds.py:613
 msgid "Explore our Battlegrounds Trinkets Tier List and learn which trinket is the best - powered by data from millions of games."

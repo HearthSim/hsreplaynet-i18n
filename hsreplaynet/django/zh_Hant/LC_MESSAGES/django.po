@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: hsreplaynet\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-04 01:40+0000\n"
-"PO-Revision-Date: 2026-12-04 03:40\n"
+"PO-Revision-Date: 2026-12-04 14:57\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
@@ -1305,12 +1305,12 @@ msgstr ""
 
 #: web/views/battlegrounds.py:500
 msgid "Explore our Comps Tier List and learn which comp is the best - powered by JeefHS, Top BGs player."
-msgstr ""
+msgstr "探索我們的流派強度排行，看看哪個流派最強 - 由頂尖英雄戰場玩家 JeefHS 提供。"
 
 #: web/views/battlegrounds.py:515
 #, python-brace-format
 msgid "Battlegrounds Comps in Season {season}"
-msgstr ""
+msgstr "第 {season} 季英雄戰場流派"
 
 #: web/views/battlegrounds.py:613
 msgid "Explore our Battlegrounds Trinkets Tier List and learn which trinket is the best - powered by data from millions of games."
