@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: hsreplaynet\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-09 01:40+0000\n"
-"PO-Revision-Date: 2026-12-09 03:40\n"
+"PO-Revision-Date: 2026-12-09 13:43\n"
 "Last-Translator: \n"
 "Language-Team: Portuguese, Brazilian\n"
 "Language: pt_BR\n"
@@ -540,7 +540,7 @@ msgstr "Não vinculado com Blizzard Entertainment."
 
 #: templates/footer.html:68
 msgid "Deck Tracker"
-msgstr ""
+msgstr "Rastreador de Deck"
 
 #: templates/footer.html:69 templates/navigation.html:306
 #: web/views/premium.py:31
@@ -553,7 +553,7 @@ msgstr ""
 
 #: templates/footer.html:71 web/views/archetypes.py:47
 msgid "Meta Tier List"
-msgstr ""
+msgstr "Tier List do Meta"
 
 #: templates/footer.html:72 web/views/arenasmith.py:14
 msgid "Arenasmith"
@@ -610,7 +610,7 @@ msgstr "Dádivas Sinistras dos Campos de Batalha"
 
 #: templates/footer.html:90
 msgid "Battlegrounds Timewarp"
-msgstr ""
+msgstr "Distorção Temporal dos Campos de Batalha"
 
 #: templates/footer.html:96
 msgid "Support"
@@ -670,7 +670,7 @@ msgstr "Hearthstone"
 
 #: templates/navigation.html:79
 msgid "Tier List"
-msgstr ""
+msgstr "Tier list"
 
 #: templates/navigation.html:89
 msgid "Parties"
@@ -917,7 +917,7 @@ msgstr "Aplicativo Companheiro do HSReplay.net"
 
 #: web/views/__init__.py:207
 msgid "Hearthstone Deck Tracker is a free companion app to help you play like the pros."
-msgstr ""
+msgstr "O Hearthstone Deck Tracker é um aplicativo complementar gratuito que ajuda você a jogar como os profissionais."
 
 #: web/views/__init__.py:274
 msgid "Contact our Support Team"
@@ -941,7 +941,7 @@ msgstr ""
 
 #: web/views/__init__.py:320
 msgid "Welcome to Hearthstone Deck Tracker"
-msgstr ""
+msgstr "Boas-vindas ao Hearthstone Deck Tracker"
 
 #: web/views/__init__.py:322
 msgid "Find out what you can do with Hearthstone Deck Tracker, as well as the website!"
@@ -950,7 +950,7 @@ msgstr ""
 #: web/views/archetypes.py:37
 #, python-brace-format
 msgid "Hearthstone Meta Tier List - {month} {year}"
-msgstr ""
+msgstr "Tier List do Meta de Hearthstone - {month} {year}"
 
 #: web/views/archetypes.py:43
 msgid "Explore the Hearthstone meta tier list, find the best decks for every class,and how the archetypes match up."
@@ -1477,11 +1477,11 @@ msgstr ""
 
 #: web/views/battlegrounds.py:1323
 msgid "Battlegrounds Timewarped Cards"
-msgstr ""
+msgstr "Cards da Distorção Temporal dos Campos de Batalha"
 
 #: web/views/battlegrounds.py:1325
 msgid "Explore the Minions, Spells & Hero Powers available in each of the Timewarped Tavern shops"
-msgstr ""
+msgstr "Explore os Lacaios, Feitiços e Poderes Heroicos disponíveis em cada loja da Taverna da Distorção Temporal"
 
 #: web/views/battlegrounds.py:1706
 msgid "Battlegrounds Compositions"
@@ -1826,7 +1826,7 @@ msgstr ""
 
 #: web/views/streamers.py:43
 msgid "Hearthstone Streamer Decks"
-msgstr ""
+msgstr "Decks de Streamers do Hearthstone"
 
 #: web/views/streamers.py:48
 msgid "See which Hearthstone decks Twitch streamers are actually playing, with each streamer's win/loss record, the ranks they hit and when they last played."
@@ -1834,7 +1834,7 @@ msgstr ""
 
 #: web/views/streamers.py:57 web/views/streamers.py:150
 msgid "Streamer Decks"
-msgstr ""
+msgstr "Decks de Streamers"
 
 #: web/views/streamers.py:110
 #, python-brace-format

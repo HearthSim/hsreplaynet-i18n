@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: hsreplaynet\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-09 01:40+0000\n"
-"PO-Revision-Date: 2026-12-09 03:40\n"
+"PO-Revision-Date: 2026-12-09 13:43\n"
 "Last-Translator: \n"
 "Language-Team: German\n"
 "Language: de_DE\n"
@@ -620,7 +620,7 @@ msgstr "Schlachtfeld-Dunkle Gaben"
 
 #: templates/footer.html:90
 msgid "Battlegrounds Timewarp"
-msgstr ""
+msgstr "Schlachtfeld-Zeitkrümmung"
 
 #: templates/footer.html:96
 msgid "Support"
@@ -927,7 +927,7 @@ msgstr "HSReplay.net-Begleiter"
 
 #: web/views/__init__.py:207
 msgid "Hearthstone Deck Tracker is a free companion app to help you play like the pros."
-msgstr ""
+msgstr "Hearthstone Deck Tracker ist eine kostenlose Begleit-App, mit der du wie die Profis spielst."
 
 #: web/views/__init__.py:274
 msgid "Contact our Support Team"
@@ -1487,11 +1487,11 @@ msgstr "Kein passender Diener gefunden."
 
 #: web/views/battlegrounds.py:1323
 msgid "Battlegrounds Timewarped Cards"
-msgstr ""
+msgstr "Schlachtfeld-Zeitkrümmungskarten"
 
 #: web/views/battlegrounds.py:1325
 msgid "Explore the Minions, Spells & Hero Powers available in each of the Timewarped Tavern shops"
-msgstr ""
+msgstr "Entdecke die Diener, Zauber und Heldenfähigkeiten, die in den einzelnen Läden des Zeitkrümmungs-Gasthauses verfügbar sind"
 
 #: web/views/battlegrounds.py:1706
 msgid "Battlegrounds Compositions"
@@ -1836,7 +1836,7 @@ msgstr "Meine Statistiken"
 
 #: web/views/streamers.py:43
 msgid "Hearthstone Streamer Decks"
-msgstr ""
+msgstr "Hearthstone-Streamer-Decks"
 
 #: web/views/streamers.py:48
 msgid "See which Hearthstone decks Twitch streamers are actually playing, with each streamer's win/loss record, the ranks they hit and when they last played."
@@ -1844,7 +1844,7 @@ msgstr ""
 
 #: web/views/streamers.py:57 web/views/streamers.py:150
 msgid "Streamer Decks"
-msgstr ""
+msgstr "Streamer-Decks"
 
 #: web/views/streamers.py:110
 #, python-brace-format

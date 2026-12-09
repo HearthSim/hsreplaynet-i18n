@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: hsreplaynet\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-09 01:40+0000\n"
-"PO-Revision-Date: 2026-12-09 03:40\n"
+"PO-Revision-Date: 2026-12-09 13:43\n"
 "Last-Translator: \n"
 "Language-Team: Spanish, Mexico\n"
 "Language: es_MX\n"
@@ -552,7 +552,7 @@ msgstr "No estámos afiliados a Blizzard Entertainment."
 
 #: templates/footer.html:68
 msgid "Deck Tracker"
-msgstr ""
+msgstr "Deck Tracker"
 
 #: templates/footer.html:69 templates/navigation.html:306
 #: web/views/premium.py:31
@@ -622,7 +622,7 @@ msgstr "Regalos oscuros de Campos de batalla"
 
 #: templates/footer.html:90
 msgid "Battlegrounds Timewarp"
-msgstr ""
+msgstr "Cronoanomalía de Campos de batalla"
 
 #: templates/footer.html:96
 msgid "Support"
@@ -1489,11 +1489,11 @@ msgstr "No se encontraron esbirros que coincidan."
 
 #: web/views/battlegrounds.py:1323
 msgid "Battlegrounds Timewarped Cards"
-msgstr ""
+msgstr "Cartas Timewarped de Campos de batalla"
 
 #: web/views/battlegrounds.py:1325
 msgid "Explore the Minions, Spells & Hero Powers available in each of the Timewarped Tavern shops"
-msgstr ""
+msgstr "Explora los esbirros, hechizos y Poderes de héroe disponibles en cada una de las tiendas de la Taberna Timewarped"
 
 #: web/views/battlegrounds.py:1706
 msgid "Battlegrounds Compositions"
@@ -1838,7 +1838,7 @@ msgstr "Mis Estadísticas"
 
 #: web/views/streamers.py:43
 msgid "Hearthstone Streamer Decks"
-msgstr ""
+msgstr "Mazos de streamers de Hearthstone"
 
 #: web/views/streamers.py:48
 msgid "See which Hearthstone decks Twitch streamers are actually playing, with each streamer's win/loss record, the ranks they hit and when they last played."
@@ -1846,7 +1846,7 @@ msgstr ""
 
 #: web/views/streamers.py:57 web/views/streamers.py:150
 msgid "Streamer Decks"
-msgstr ""
+msgstr "Mazos de streamers"
 
 #: web/views/streamers.py:110
 #, python-brace-format

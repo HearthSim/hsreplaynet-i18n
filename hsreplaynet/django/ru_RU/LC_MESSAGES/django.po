@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: hsreplaynet\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-09 01:40+0000\n"
-"PO-Revision-Date: 2026-12-09 03:40\n"
+"PO-Revision-Date: 2026-12-09 13:43\n"
 "Last-Translator: \n"
 "Language-Team: Russian\n"
 "Language: ru_RU\n"
@@ -540,7 +540,7 @@ msgstr "Не связан с Blizzard Entertainment."
 
 #: templates/footer.html:68
 msgid "Deck Tracker"
-msgstr ""
+msgstr "Трекер колоды"
 
 #: templates/footer.html:69 templates/navigation.html:306
 #: web/views/premium.py:31
@@ -553,7 +553,7 @@ msgstr ""
 
 #: templates/footer.html:71 web/views/archetypes.py:47
 msgid "Meta Tier List"
-msgstr ""
+msgstr "Тир-лист меты"
 
 #: templates/footer.html:72 web/views/arenasmith.py:14
 msgid "Arenasmith"
@@ -610,7 +610,7 @@ msgstr "Темные дары Полей сражений"
 
 #: templates/footer.html:90
 msgid "Battlegrounds Timewarp"
-msgstr ""
+msgstr "Хрономалия на Полях сражений"
 
 #: templates/footer.html:96
 msgid "Support"
@@ -718,7 +718,7 @@ msgstr "Задачи"
 #: templates/navigation.html:186 templates/navigation.html:271
 #: templates/navigation.html:289
 msgid "NEW"
-msgstr ""
+msgstr "НОВОЕ"
 
 #: templates/navigation.html:200 web/views/battlegrounds.py:791
 msgid "Dark Gifts"
@@ -917,7 +917,7 @@ msgstr "Приложение для синхронизации с HSReplay.net"
 
 #: web/views/__init__.py:207
 msgid "Hearthstone Deck Tracker is a free companion app to help you play like the pros."
-msgstr ""
+msgstr "Hearthstone Deck Tracker — бесплатное приложение-компаньон, которое поможет вам играть как профи."
 
 #: web/views/__init__.py:274
 msgid "Contact our Support Team"
@@ -950,7 +950,7 @@ msgstr "Узнайте, что вы можете сделать с Hearthstone D
 #: web/views/archetypes.py:37
 #, python-brace-format
 msgid "Hearthstone Meta Tier List - {month} {year}"
-msgstr ""
+msgstr "Тир-лист меты Hearthstone — {month} {year}"
 
 #: web/views/archetypes.py:43
 msgid "Explore the Hearthstone meta tier list, find the best decks for every class,and how the archetypes match up."
@@ -1477,11 +1477,11 @@ msgstr "Подходящих существ не найдено."
 
 #: web/views/battlegrounds.py:1323
 msgid "Battlegrounds Timewarped Cards"
-msgstr ""
+msgstr "Карты хрономалии на Полях сражений"
 
 #: web/views/battlegrounds.py:1325
 msgid "Explore the Minions, Spells & Hero Powers available in each of the Timewarped Tavern shops"
-msgstr ""
+msgstr "Изучите существ, заклинания и силы героя, доступные в каждой лавке Таверны Timewarped"
 
 #: web/views/battlegrounds.py:1706
 msgid "Battlegrounds Compositions"
@@ -1826,7 +1826,7 @@ msgstr "Моя статистика"
 
 #: web/views/streamers.py:43
 msgid "Hearthstone Streamer Decks"
-msgstr ""
+msgstr "Колоды стримеров Hearthstone"
 
 #: web/views/streamers.py:48
 msgid "See which Hearthstone decks Twitch streamers are actually playing, with each streamer's win/loss record, the ranks they hit and when they last played."
@@ -1834,7 +1834,7 @@ msgstr ""
 
 #: web/views/streamers.py:57 web/views/streamers.py:150
 msgid "Streamer Decks"
-msgstr ""
+msgstr "Колоды стримеров"
 
 #: web/views/streamers.py:110
 #, python-brace-format
