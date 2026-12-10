@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: hsreplaynet\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-09 01:40+0000\n"
-"PO-Revision-Date: 2026-12-10 15:40\n"
+"POT-Creation-Date: 2026-12-10 18:15+0000\n"
+"PO-Revision-Date: 2026-12-10 22:12\n"
 "Last-Translator: \n"
 "Language-Team: Portuguese, Brazilian\n"
 "Language: pt_BR\n"
@@ -109,57 +109,57 @@ msgstr ""
 msgid "Code has been applied to your account."
 msgstr ""
 
-#: battlegrounds/models.py:203
+#: battlegrounds/models.py:210
 msgctxt "plural Battlegrounds minion type"
 msgid "Beasts"
 msgstr "Feras"
 
-#: battlegrounds/models.py:204
+#: battlegrounds/models.py:211
 msgctxt "plural Battlegrounds minion type"
 msgid "Dragons"
 msgstr "Dragões"
 
-#: battlegrounds/models.py:205
+#: battlegrounds/models.py:212
 msgctxt "plural Battlegrounds minion type"
 msgid "Demons"
 msgstr "Demônios"
 
-#: battlegrounds/models.py:206
+#: battlegrounds/models.py:213
 msgctxt "plural Battlegrounds minion type"
 msgid "Elementals"
 msgstr "Elementais"
 
-#: battlegrounds/models.py:207
+#: battlegrounds/models.py:214
 msgctxt "plural Battlegrounds minion type"
 msgid "Mechs"
 msgstr "Mecanoides"
 
-#: battlegrounds/models.py:208
+#: battlegrounds/models.py:215
 msgctxt "plural Battlegrounds minion type"
 msgid "Murlocs"
 msgstr "Murlocs"
 
-#: battlegrounds/models.py:209
+#: battlegrounds/models.py:216
 msgctxt "plural Battlegrounds minion type"
 msgid "Naga"
 msgstr "Naga"
 
-#: battlegrounds/models.py:210
+#: battlegrounds/models.py:217
 msgctxt "plural Battlegrounds minion type"
 msgid "Pirates"
 msgstr "Piratas"
 
-#: battlegrounds/models.py:211
+#: battlegrounds/models.py:218
 msgctxt "plural Battlegrounds minion type"
 msgid "Quilboar"
 msgstr "Javatusco"
 
-#: battlegrounds/models.py:212
+#: battlegrounds/models.py:219
 msgctxt "plural Battlegrounds minion type"
 msgid "Undead"
 msgstr "Mortos-vivos"
 
-#: battlegrounds/models.py:213
+#: battlegrounds/models.py:220
 msgctxt "plural Battlegrounds minion type"
 msgid "Aberrations"
 msgstr "Aberrações"
@@ -542,7 +542,7 @@ msgstr "Não vinculado com Blizzard Entertainment."
 msgid "Deck Tracker"
 msgstr "Rastreador de Deck"
 
-#: templates/footer.html:69 templates/navigation.html:306
+#: templates/footer.html:69 templates/navigation.html:320
 #: web/views/premium.py:31
 msgid "Premium"
 msgstr "Premium"
@@ -579,32 +579,32 @@ msgstr "Overlay de Campos de Batalha"
 msgid "Get Tier7"
 msgstr "Obter Tier7"
 
-#: templates/footer.html:83 web/views/battlegrounds.py:483
+#: templates/footer.html:83 web/views/battlegrounds.py:487
 msgid "Battlegrounds Heroes"
 msgstr "Heróis do Campos de Batalha"
 
-#: templates/footer.html:84 web/views/battlegrounds.py:498
+#: templates/footer.html:84 web/views/battlegrounds.py:502
 msgid "Battlegrounds Comps"
 msgstr "Comps do Campos de Batalha"
 
-#: templates/footer.html:85 web/views/battlegrounds.py:1025
-#: web/views/battlegrounds.py:1091
+#: templates/footer.html:85 web/views/battlegrounds.py:1029
+#: web/views/battlegrounds.py:1095
 msgid "Battlegrounds Minions"
 msgstr "Lacaios dos Campos de Batalha"
 
-#: templates/footer.html:86 web/views/battlegrounds.py:674
+#: templates/footer.html:86 web/views/battlegrounds.py:678
 msgid "Battlegrounds Anomalies"
 msgstr ""
 
-#: templates/footer.html:87 web/views/battlegrounds.py:730
+#: templates/footer.html:87 web/views/battlegrounds.py:734
 msgid "Battlegrounds Quests"
 msgstr "Missões dos Campos de Batalha"
 
-#: templates/footer.html:88 web/views/battlegrounds.py:611
+#: templates/footer.html:88 web/views/battlegrounds.py:615
 msgid "Battlegrounds Trinkets"
 msgstr "Berloques dos Campos de Batalha"
 
-#: templates/footer.html:89 web/views/battlegrounds.py:782
+#: templates/footer.html:89 web/views/battlegrounds.py:786
 msgid "Battlegrounds Dark Gifts"
 msgstr "Dádivas Sinistras dos Campos de Batalha"
 
@@ -612,27 +612,31 @@ msgstr "Dádivas Sinistras dos Campos de Batalha"
 msgid "Battlegrounds Timewarp"
 msgstr "Distorção Temporal dos Campos de Batalha"
 
-#: templates/footer.html:96
+#: templates/footer.html:91
+msgid "Battlegrounds Patch Notes"
+msgstr ""
+
+#: templates/footer.html:97
 msgid "Support"
 msgstr "Suporte"
 
-#: templates/footer.html:109
+#: templates/footer.html:110
 msgid "Help Center"
 msgstr "Central de Ajuda"
 
-#: templates/footer.html:111
+#: templates/footer.html:112
 msgid "Your Account"
 msgstr "Sua Conta"
 
-#: templates/footer.html:114
+#: templates/footer.html:115
 msgid "Terms of Service"
 msgstr "Termos de Serviço"
 
-#: templates/footer.html:117
+#: templates/footer.html:118
 msgid "Privacy Policy"
 msgstr "Política de Privacidade"
 
-#: templates/footer.html:119
+#: templates/footer.html:120
 msgid "Get in Touch"
 msgstr ""
 
@@ -648,15 +652,15 @@ msgstr "Esta reprodução não está disponível"
 msgid "Toggle navigation"
 msgstr "Ativar/desativar navegação"
 
-#: templates/navigation.html:48 web/views/battlegrounds.py:171
-#: web/views/battlegrounds.py:396 web/views/battlegrounds.py:491
-#: web/views/battlegrounds.py:506 web/views/battlegrounds.py:618
-#: web/views/battlegrounds.py:681 web/views/battlegrounds.py:737
-#: web/views/battlegrounds.py:790 web/views/battlegrounds.py:800
-#: web/views/battlegrounds.py:816 web/views/battlegrounds.py:889
-#: web/views/battlegrounds.py:1029 web/views/battlegrounds.py:1078
-#: web/views/battlegrounds.py:1130 web/views/battlegrounds.py:1331
-#: web/views/battlegrounds.py:1885
+#: templates/navigation.html:48 web/views/battlegrounds.py:175
+#: web/views/battlegrounds.py:400 web/views/battlegrounds.py:495
+#: web/views/battlegrounds.py:510 web/views/battlegrounds.py:622
+#: web/views/battlegrounds.py:685 web/views/battlegrounds.py:741
+#: web/views/battlegrounds.py:794 web/views/battlegrounds.py:804
+#: web/views/battlegrounds.py:820 web/views/battlegrounds.py:893
+#: web/views/battlegrounds.py:1033 web/views/battlegrounds.py:1082
+#: web/views/battlegrounds.py:1134 web/views/battlegrounds.py:1335
+#: web/views/battlegrounds.py:1398 web/views/battlegrounds.py:2006
 msgid "Battlegrounds"
 msgstr "Battlegrounds"
 
@@ -676,100 +680,104 @@ msgstr "Tier list"
 msgid "Parties"
 msgstr ""
 
-#: templates/navigation.html:95 templates/navigation.html:320
+#: templates/navigation.html:95 templates/navigation.html:334
 #: web/views/__init__.py:215
 msgid "Downloads"
 msgstr "Downloads"
 
-#: templates/navigation.html:102 web/views/battlegrounds.py:172
+#: templates/navigation.html:102 web/views/battlegrounds.py:176
 msgid "Overlay"
 msgstr "Overlay"
 
-#: templates/navigation.html:113 web/views/battlegrounds.py:397
+#: templates/navigation.html:113 web/views/battlegrounds.py:401
 msgid "Tier7"
 msgstr "Tier7"
 
 #: templates/navigation.html:116 templates/navigation.html:120
-#: templates/navigation.html:309 templates/navigation.html:312
+#: templates/navigation.html:323 templates/navigation.html:326
 msgid "SALE!"
 msgstr "OFERTA!"
 
-#: templates/navigation.html:132 web/views/battlegrounds.py:507
-#: web/views/battlegrounds.py:1894
+#: templates/navigation.html:132 web/views/battlegrounds.py:511
+#: web/views/battlegrounds.py:2015
 msgid "Comps"
 msgstr "Composições"
 
-#: templates/navigation.html:144 web/views/battlegrounds.py:619
+#: templates/navigation.html:144 web/views/battlegrounds.py:623
 msgid "Trinkets"
 msgstr "Berloques"
 
-#: templates/navigation.html:157 web/views/battlegrounds.py:1332
+#: templates/navigation.html:157 web/views/battlegrounds.py:1336
 msgid "Timewarp"
 msgstr "Distorção Temporal"
 
-#: templates/navigation.html:170 web/views/battlegrounds.py:817
+#: templates/navigation.html:170 web/views/battlegrounds.py:821
 msgid "Darkmoon Prizes"
 msgstr "Prêmios de Negraluna"
 
-#: templates/navigation.html:183 web/views/battlegrounds.py:738
+#: templates/navigation.html:183 web/views/battlegrounds.py:742
 msgid "Quests"
 msgstr "Missões"
 
-#: templates/navigation.html:186 templates/navigation.html:271
-#: templates/navigation.html:289
+#: templates/navigation.html:186 templates/navigation.html:247
+#: templates/navigation.html:285 templates/navigation.html:303
 msgid "NEW"
 msgstr "NOVO"
 
-#: templates/navigation.html:200 web/views/battlegrounds.py:791
+#: templates/navigation.html:200 web/views/battlegrounds.py:795
 msgid "Dark Gifts"
 msgstr "Dádivas Sinistras"
 
-#: templates/navigation.html:213 web/views/battlegrounds.py:682
+#: templates/navigation.html:213 web/views/battlegrounds.py:686
 msgid "Anomalies"
 msgstr "Anomalias"
 
-#: templates/navigation.html:224 web/views/battlegrounds.py:492
-#: web/views/battlegrounds.py:898
+#: templates/navigation.html:224 web/views/battlegrounds.py:496
+#: web/views/battlegrounds.py:902
 msgid "Heroes"
 msgstr "Heróis"
 
-#: templates/navigation.html:234 web/views/battlegrounds.py:1030
-#: web/views/battlegrounds.py:1089
+#: templates/navigation.html:234 web/views/battlegrounds.py:1034
+#: web/views/battlegrounds.py:1093
 msgid "Minions"
 msgstr "Lacaios"
 
-#: templates/navigation.html:243
+#: templates/navigation.html:246
+msgid "Patch Notes"
+msgstr ""
+
+#: templates/navigation.html:257
 msgid "Trending"
 msgstr "Tendências"
 
-#: templates/navigation.html:252 templates/navigation.html:258
+#: templates/navigation.html:266 templates/navigation.html:272
 msgid "Meta"
 msgstr "Meta"
 
-#: templates/navigation.html:253
+#: templates/navigation.html:267
 msgid "Back soon!"
 msgstr ""
 
-#: templates/navigation.html:269
+#: templates/navigation.html:283
 msgid "Decks"
 msgstr "Decks"
 
-#: templates/navigation.html:278 web/views/arena.py:74 web/views/cards.py:42
+#: templates/navigation.html:292 web/views/arena.py:74 web/views/cards.py:42
 #: web/views/cards.py:175
 msgid "Cards"
 msgstr "Cartas"
 
-#: templates/navigation.html:298 web/views/arena.py:25 web/views/arena.py:42
+#: templates/navigation.html:312 web/views/arena.py:25 web/views/arena.py:42
 #: web/views/arena.py:73 web/views/arena.py:100 web/views/arena.py:128
 msgid "Arena"
 msgstr "Arena"
 
-#: templates/navigation.html:350
+#: templates/navigation.html:364
 #, python-format
 msgid "View the latest card reveals for the next Hearthstone expansion: %(spoiler_set)s "
 msgstr ""
 
-#: templates/navigation.html:364
+#: templates/navigation.html:378
 msgid "We are currently updating this section for the latest Battlegrounds patch. You may temporarily encounter incomplete or delayed data."
 msgstr ""
 
@@ -1159,360 +1167,374 @@ msgstr ""
 msgid "Arenasmith - Draft Assistant for Hearthstone Arena"
 msgstr ""
 
-#: web/views/battlegrounds.py:104
+#: web/views/battlegrounds.py:108
 #, python-brace-format
 msgid "Season {number}"
 msgstr "Temporada {number}"
 
-#: web/views/battlegrounds.py:166
+#: web/views/battlegrounds.py:170
 msgid "Download Hearthstone Deck Tracker for Battlegrounds"
 msgstr "Baixe o Hearthstone Deck Tracker para o Campos de Batalha"
 
-#: web/views/battlegrounds.py:183
+#: web/views/battlegrounds.py:187
 msgid "Is Hearthstone Deck Tracker free?"
 msgstr "O Hearthstone Deck Tracker é grátis?"
 
-#: web/views/battlegrounds.py:185
+#: web/views/battlegrounds.py:189
 msgid "Yes, every Battlegrounds feature in the overlay is free and most have no limits. Tier7 features, which require our servers, can be used by anyone in two matches each week, for the entire match. Subscribers can use them in all their matches."
 msgstr "Sim, todos os recursos dos Campos de Batalha no overlay são grátis e a maioria não tem limites. Os recursos do Tier7, que precisam dos nossos servidores, podem ser usados por qualquer pessoa em duas partidas por semana, durante a partida inteira. Assinantes podem usá-los em todas as suas partidas."
 
-#: web/views/battlegrounds.py:192
+#: web/views/battlegrounds.py:196
 msgid "Is Hearthstone Deck Tracker safe to use? Will I get banned?"
 msgstr "O Hearthstone Deck Tracker é seguro de usar? Vou ser banido?"
 
-#: web/views/battlegrounds.py:194
+#: web/views/battlegrounds.py:198
 msgid "Hearthstone Deck Tracker is fully compliant with Blizzard's policies. It only reads publicly available game log files, it never injects code or modifies the game client. Over 20 million players have used it safely since 2015."
 msgstr "O Hearthstone Deck Tracker está totalmente em conformidade com as políticas da Blizzard. Ele apenas lê arquivos de log do jogo disponíveis publicamente, nunca injeta código nem modifica o cliente do jogo. Mais de 20 milhões de jogadores o usam com segurança desde 2015."
 
-#: web/views/battlegrounds.py:201
+#: web/views/battlegrounds.py:205
 msgid "What is Tier7?"
 msgstr "O que é o Tier7?"
 
-#: web/views/battlegrounds.py:203
+#: web/views/battlegrounds.py:207
 msgid "Tier7 is a set of free features in Hearthstone Deck Tracker that use our servers to show you lobby-specific data while you play which you can use a limited number of times each week. This includes hero picking stats tailored to your lobby, curated comp guides, first place stats, and more."
 msgstr "O Tier7 é um conjunto de recursos grátis no Hearthstone Deck Tracker que usam nossos servidores para mostrar dados específicos do lobby enquanto você joga, e que você pode usar um número limitado de vezes por semana. Isso inclui estatísticas de escolha de heróis ajustadas ao seu lobby, guias de composições selecionados, estatísticas de primeiro lugar e muito mais."
 
-#: web/views/battlegrounds.py:209
+#: web/views/battlegrounds.py:213
 msgid "Every player can use the Tier7 features in two matches each week, to limit the load on our servers. By supporting HSReplay.net with a subscription, you get to use it in all your matches!"
 msgstr "Todo jogador pode usar os recursos do Tier7 em duas partidas por semana, para limitar a carga em nossos servidores. Ao apoiar o HSReplay.net com uma assinatura, você passa a usá-lo em todas as suas partidas!"
 
-#: web/views/battlegrounds.py:214
+#: web/views/battlegrounds.py:218
 msgid "Oh and: we named it before Hearthstone got a Tavern \"Tier 7\". We get the irony."
 msgstr "Ah, e: nós demos esse nome antes de o Hearthstone ter uma Taverna de \"Tier 7\". Entendemos a ironia."
 
-#: web/views/battlegrounds.py:219
+#: web/views/battlegrounds.py:223
 msgid "Does Hearthstone Deck Tracker support Duos?"
 msgstr "O Hearthstone Deck Tracker suporta Duplas?"
 
-#: web/views/battlegrounds.py:221
+#: web/views/battlegrounds.py:225
 msgid "Yes! Almost every single feature works in Battlegrounds Duos just like you'd expect. Bob's Buddy is optimized for Duos just like for Solos and the Tavern Browser shows Duos minions when you're playing that mode. The website also features Duos checkboxes on most pages, so you can browse Hero pick rates or the Duos minions right here."
 msgstr "Sim! Quase todos os recursos funcionam nos Campos de Batalha Duplas exatamente como você espera. O Bob's Buddy é otimizado para Duplas assim como para Solo, e o Navegador da Taverna mostra os lacaios de Duplas quando você está jogando esse modo. O site também tem caixas de seleção de Duplas na maioria das páginas, então você pode explorar as taxas de escolha de Heróis ou os lacaios de Duplas aqui mesmo."
 
-#: web/views/battlegrounds.py:229
+#: web/views/battlegrounds.py:233
 msgid "Do I need an account to use Hearthstone Deck Tracker?"
 msgstr "Preciso de uma conta para usar o Hearthstone Deck Tracker?"
 
-#: web/views/battlegrounds.py:231
+#: web/views/battlegrounds.py:235
 msgid "No account is required! Simply download and install, the overlay will start working automatically when you launch it alongside Hearthstone."
 msgstr "Nenhuma conta é necessária! Basta baixar e instalar: o overlay começa a funcionar automaticamente quando você o inicia junto com o Hearthstone."
 
-#: web/views/battlegrounds.py:237 web/views/battlegrounds.py:433
+#: web/views/battlegrounds.py:241 web/views/battlegrounds.py:437
 msgid "How often is the data updated?"
 msgstr "Com que frequência os dados são atualizados?"
 
-#: web/views/battlegrounds.py:239
+#: web/views/battlegrounds.py:243
 msgid "Our meta statistics update every hour with the latest games. New patch data is typically available within 2 hours of release, so you always have current information."
 msgstr "Nossas estatísticas do meta são atualizadas a cada hora com as partidas mais recentes. Os dados de novos patches geralmente ficam disponíveis em até 2 horas após o lançamento, então você sempre tem informações atuais."
 
-#: web/views/battlegrounds.py:245
+#: web/views/battlegrounds.py:249
 msgid "Can I use the overlay on Mac?"
 msgstr "Posso usar o overlay no Mac?"
 
-#: web/views/battlegrounds.py:247
+#: web/views/battlegrounds.py:251
 msgid "Yes! HSTracker is our companion app for macOS with most of the features, including Tier7."
 msgstr "Sim! O HSTracker é nosso aplicativo complementar para macOS com a maioria dos recursos, incluindo o Tier7."
 
-#: web/views/battlegrounds.py:252
+#: web/views/battlegrounds.py:256
 msgid "Do I need a powerful gaming PC to run Hearthstone Deck Tracker?"
 msgstr "Preciso de um PC gamer potente para rodar o Hearthstone Deck Tracker?"
 
-#: web/views/battlegrounds.py:254
+#: web/views/battlegrounds.py:258
 msgid "Not necessarily. We think Hearthstone Deck Tracker is the best choice for any PC: it takes advantage of extra performance headroom on powerful devices and especially in Battlegrounds, the overlay uses modern visuals. However, it's also fast and efficient on older devices."
 msgstr "Não necessariamente. Achamos que o Hearthstone Deck Tracker é a melhor escolha para qualquer PC: ele aproveita a margem extra de desempenho em dispositivos potentes e, especialmente nos Campos de Batalha, o overlay usa visuais modernos. No entanto, ele também é rápido e eficiente em dispositivos mais antigos."
 
-#: web/views/battlegrounds.py:261
+#: web/views/battlegrounds.py:265
 msgid "What makes Hearthstone Deck Tracker better than similar products?"
 msgstr "O que torna o Hearthstone Deck Tracker melhor do que produtos semelhantes?"
 
-#: web/views/battlegrounds.py:263
+#: web/views/battlegrounds.py:267
 msgid "Don't just ask us, try it out! Hearthstone Deck Tracker is a free, standalone download that we've been building in the open for over 10 years and does not contain any ads. It's run by a small team of independent developers and used by millions of players around the world, including most Battlegrounds streamers. We're pretty sure we have the most Battlegrounds data in the world, outside of Blizzard of course, and we make good use of it:"
 msgstr "Não acredite só na nossa palavra, experimente! O Hearthstone Deck Tracker é um download gratuito e independente que construímos abertamente há mais de 10 anos e não contém nenhum anúncio. Ele é mantido por uma pequena equipe de desenvolvedores independentes e usado por milhões de jogadores no mundo todo, incluindo a maioria dos streamers de Campos de Batalha. Temos quase certeza de que temos a maior quantidade de dados de Campos de Batalha do mundo, fora a Blizzard, é claro, e fazemos bom uso deles:"
 
-#: web/views/battlegrounds.py:271
+#: web/views/battlegrounds.py:275
 msgid "Instead of delivering raw numbers from a database, we sanity-check our data, dynamically filter it to match your lobby, and use stochastic methods to predict what we don't have. We're obsessed with data, and hope it shows!"
 msgstr "Em vez de entregar números brutos de um banco de dados, verificamos a consistência dos nossos dados, os filtramos dinamicamente para corresponder ao seu lobby e usamos métodos estocásticos para prever o que não temos. Somos obcecados por dados, e esperamos que isso fique evidente!"
 
-#: web/views/battlegrounds.py:276
+#: web/views/battlegrounds.py:280
 msgid "We've also spent an unreasonable amount of time integrating the overlay into the game the best way possible, getting out of your way when interacting with your friends list, the game menus or other critical game elements. This is something that no other tool does to the same degree."
 msgstr "Também investimos uma quantidade absurda de tempo integrando o overlay ao jogo da melhor forma possível, saindo do seu caminho ao interagir com sua lista de amigos, os menus do jogo ou outros elementos críticos do jogo. Isso é algo que nenhuma outra ferramenta faz no mesmo nível."
 
-#: web/views/battlegrounds.py:308
+#: web/views/battlegrounds.py:312
 msgid "Battleground Stats & Guides"
 msgstr "Estatísticas e Guias dos Campos de Batalha"
 
-#: web/views/battlegrounds.py:310
+#: web/views/battlegrounds.py:314
 msgid "Master Hearthstone Battlegrounds with data-driven insights. Explore hero tier lists, winning compositions, minion stats, and more!"
 msgstr "Domine os Campos de Batalha do Hearthstone com análises baseadas em dados. Explore tier lists de heróis, composições vencedoras, estatísticas de lacaios e muito mais!"
 
-#: web/views/battlegrounds.py:386
+#: web/views/battlegrounds.py:390
 msgid "Level up your gameplay with Tier7's in-depth Battlegrounds statistics, including actionable information about the best heroes, compositions, minions, and more!"
 msgstr "Suba de nível no seu jogo com as estatísticas aprofundadas dos Campos de Batalha do Tier7, incluindo informações práticas sobre os melhores heróis, composições, lacaios e muito mais!"
 
-#: web/views/battlegrounds.py:407
+#: web/views/battlegrounds.py:411
 msgid "What benefits do I get with a subscription?"
 msgstr "Que benefícios eu ganho com uma assinatura?"
 
-#: web/views/battlegrounds.py:409
+#: web/views/battlegrounds.py:413
 msgid "As a subscriber, you can use Tier7 features in all the matches you play. This includes hero picking stats tailored to your lobby, curated comp guides, first place stats, and more. You also get exclusive access to global and personal stats on the website."
 msgstr "Como assinante, você pode usar os recursos do Tier7 em todas as partidas que jogar. Isso inclui estatísticas de escolha de heróis ajustadas ao seu lobby, guias de composições selecionados, estatísticas de primeiro lugar e muito mais. Você também ganha acesso exclusivo a estatísticas globais e pessoais no site."
 
-#: web/views/battlegrounds.py:416
+#: web/views/battlegrounds.py:420
 msgid "Do I need to pay for Tier7?"
 msgstr "Preciso pagar pelo Tier7?"
 
-#: web/views/battlegrounds.py:418
+#: web/views/battlegrounds.py:422
 msgid "No, all in-game Tier7 features are available for free twice a week simply by playing with Hearthstone Deck Tracker. If you need more, you can subscribe."
 msgstr "Não, todos os recursos do Tier7 dentro do jogo estão disponíveis gratuitamente duas vezes por semana, basta jogar com o Hearthstone Deck Tracker. Se precisar de mais, você pode assinar."
 
-#: web/views/battlegrounds.py:424
+#: web/views/battlegrounds.py:428
 msgid "Do I need the Hearthstone Deck Tracker for web features?"
 msgstr "Preciso do Hearthstone Deck Tracker para os recursos do site?"
 
-#: web/views/battlegrounds.py:426
+#: web/views/battlegrounds.py:430
 msgid "Not necessarily. The global stats on the website work independently, however personal stats are only available with games played with Hearthstone Deck Tracker. The lobby-specific features, like hero picking stats and first place stats, always require the deck tracker."
 msgstr "Não necessariamente. As estatísticas globais do site funcionam de forma independente, porém as estatísticas pessoais só estão disponíveis com partidas jogadas com o Hearthstone Deck Tracker. Os recursos específicos de lobby, como estatísticas de escolha de heróis e de primeiro lugar, sempre exigem o deck tracker."
 
-#: web/views/battlegrounds.py:435
+#: web/views/battlegrounds.py:439
 msgid "Our meta statistics update every hour with the latest games. New patch data is typically available within 2 hours of release."
 msgstr "Nossas estatísticas do meta são atualizadas a cada hora com as partidas mais recentes. Dados de novos patches geralmente ficam disponíveis em até 2 horas após o lançamento."
 
-#: web/views/battlegrounds.py:440
+#: web/views/battlegrounds.py:444
 msgid "What MMR bracket should I be to benefit?"
 msgstr "Em qual faixa de MMR eu preciso estar para me beneficiar?"
 
-#: web/views/battlegrounds.py:442
+#: web/views/battlegrounds.py:446
 msgid "Tier7 helps players at all skill levels. Whether you're climbing from 2k or pushing for top 200, our data ensures you get relevant information for you."
 msgstr "O Tier7 ajuda jogadores de todos os níveis de habilidade. Seja subindo a partir de 2k ou buscando o top 200, nossos dados garantem que você receba informações relevantes para você."
 
-#: web/views/battlegrounds.py:448
+#: web/views/battlegrounds.py:452
 msgid "Is my account data secure?"
 msgstr "Os dados da minha conta estão seguros?"
 
-#: web/views/battlegrounds.py:450
+#: web/views/battlegrounds.py:454
 msgid "Absolutely. We use industry-standard encryption and never share your personal information. Your gameplay data is anonymized in our aggregated statistics."
 msgstr "Com certeza. Usamos criptografia de padrão da indústria e nunca compartilhamos suas informações pessoais. Seus dados de jogo são anonimizados em nossas estatísticas agregadas."
 
-#: web/views/battlegrounds.py:456
+#: web/views/battlegrounds.py:460
 msgid "Can I cancel the subscription anytime?"
 msgstr "Posso cancelar a assinatura a qualquer momento?"
 
-#: web/views/battlegrounds.py:458
+#: web/views/battlegrounds.py:462
 msgid "Yes! You can cancel your subscription at any time from your account settings. You'll continue to have access until the end of your billing period."
 msgstr "Sim! Você pode cancelar sua assinatura a qualquer momento nas configurações da sua conta. Você continuará tendo acesso até o fim do seu período de cobrança."
 
-#: web/views/battlegrounds.py:476
+#: web/views/battlegrounds.py:480
 msgid "HSReplay.net Tier7 for Battlegrounds"
 msgstr "HSReplay.net Tier7 para Campos de Batalha"
 
-#: web/views/battlegrounds.py:485
+#: web/views/battlegrounds.py:489
 msgid "Explore our Battlegrounds Hero Tier List and learn which hero is the best - powered by data from millions of games."
 msgstr ""
 
-#: web/views/battlegrounds.py:500
+#: web/views/battlegrounds.py:504
 msgid "Explore our Comps Tier List and learn which comp is the best - powered by JeefHS, Top BGs player."
 msgstr "Explore nossa Tier List de Comps e descubra qual é a melhor comp - com a curadoria de JeefHS, jogador top de Campos de Batalha."
 
-#: web/views/battlegrounds.py:515
+#: web/views/battlegrounds.py:519
 #, python-brace-format
 msgid "Battlegrounds Comps in Season {season}"
 msgstr "Comps de Campos de Batalha na Temporada {season}"
 
-#: web/views/battlegrounds.py:613
+#: web/views/battlegrounds.py:617
 msgid "Explore our Battlegrounds Trinkets Tier List and learn which trinket is the best - powered by data from millions of games."
 msgstr ""
 
-#: web/views/battlegrounds.py:676
+#: web/views/battlegrounds.py:680
 msgid "Explore our Battlegrounds Anomalies List and learn which anomalies are more common - powered by data from millions of games."
 msgstr ""
 
-#: web/views/battlegrounds.py:732
+#: web/views/battlegrounds.py:736
 msgid "Explore our Battlegrounds Quests List and learn which quests are the best - powered by data from millions of games."
 msgstr ""
 
-#: web/views/battlegrounds.py:784
+#: web/views/battlegrounds.py:788
 msgid "Explore our Battlegrounds Dark Gifts List and learn which Dark Gifts are available in Hearthstone Battlegrounds."
 msgstr ""
 
-#: web/views/battlegrounds.py:797
+#: web/views/battlegrounds.py:801
 msgid "Battlegrounds Duos Heroes"
 msgstr ""
 
-#: web/views/battlegrounds.py:801
+#: web/views/battlegrounds.py:805
 msgid "Duos Heroes"
 msgstr ""
 
-#: web/views/battlegrounds.py:813
+#: web/views/battlegrounds.py:817
 msgid "Battlegrounds Darkmoon Prizes"
 msgstr ""
 
-#: web/views/battlegrounds.py:826
+#: web/views/battlegrounds.py:830
 msgid "Battlegrounds Hero"
 msgstr ""
 
-#: web/views/battlegrounds.py:856
+#: web/views/battlegrounds.py:860
 msgid "No matching hero found."
 msgstr ""
 
-#: web/views/battlegrounds.py:1017
+#: web/views/battlegrounds.py:1021
 msgid "Battlegrounds Duos Hero"
 msgstr ""
 
-#: web/views/battlegrounds.py:1060
+#: web/views/battlegrounds.py:1064
 msgid "Beast"
 msgstr "Fera"
 
-#: web/views/battlegrounds.py:1061
+#: web/views/battlegrounds.py:1065
 msgid "Demon"
 msgstr "Demônio"
 
-#: web/views/battlegrounds.py:1062
+#: web/views/battlegrounds.py:1066
 msgid "Dragon"
 msgstr "Dragão"
 
-#: web/views/battlegrounds.py:1063
+#: web/views/battlegrounds.py:1067
 msgid "Elemental"
 msgstr "Elemental"
 
-#: web/views/battlegrounds.py:1064
+#: web/views/battlegrounds.py:1068
 msgid "Mech"
 msgstr "Mecanoide"
 
-#: web/views/battlegrounds.py:1065
+#: web/views/battlegrounds.py:1069
 msgid "Murloc"
 msgstr "Murloc"
 
-#: web/views/battlegrounds.py:1066
+#: web/views/battlegrounds.py:1070
 msgid "Naga"
 msgstr "Naga"
 
-#: web/views/battlegrounds.py:1067
+#: web/views/battlegrounds.py:1071
 msgid "Pirate"
 msgstr "Pirata"
 
-#: web/views/battlegrounds.py:1068
+#: web/views/battlegrounds.py:1072
 msgid "Quilboar"
 msgstr "Javatusco"
 
-#: web/views/battlegrounds.py:1069
+#: web/views/battlegrounds.py:1073
 msgid "Undead"
 msgstr "Morto-Vivo"
 
-#: web/views/battlegrounds.py:1070
+#: web/views/battlegrounds.py:1074
 msgid "Aberration"
 msgstr "Aberração"
 
-#: web/views/battlegrounds.py:1075 web/views/battlegrounds.py:1157
+#: web/views/battlegrounds.py:1079 web/views/battlegrounds.py:1161
 msgid "Battlegrounds Duos Minions"
 msgstr ""
 
-#: web/views/battlegrounds.py:1079 web/views/battlegrounds.py:1155
+#: web/views/battlegrounds.py:1083 web/views/battlegrounds.py:1159
 msgid "Duos Minions"
 msgstr ""
 
-#: web/views/battlegrounds.py:1092
+#: web/views/battlegrounds.py:1096
 #, python-brace-format
 msgid "Battlegrounds {type} Minions"
 msgstr ""
 
-#: web/views/battlegrounds.py:1093
+#: web/views/battlegrounds.py:1097
 #, python-brace-format
 msgid "Battlegrounds Tier {tier} Minions"
 msgstr ""
 
-#: web/views/battlegrounds.py:1094
+#: web/views/battlegrounds.py:1098
 #, python-brace-format
 msgid "Battlegrounds Tier {tier} {type} Minions"
 msgstr ""
 
-#: web/views/battlegrounds.py:1102
+#: web/views/battlegrounds.py:1106
 msgid "Invalid Tavern Tier."
 msgstr ""
 
-#: web/views/battlegrounds.py:1108
+#: web/views/battlegrounds.py:1112
 msgid "No matching minion type found."
 msgstr ""
 
-#: web/views/battlegrounds.py:1158
+#: web/views/battlegrounds.py:1162
 #, python-brace-format
 msgid "Battlegrounds Duos {type} Minions"
 msgstr ""
 
-#: web/views/battlegrounds.py:1159
+#: web/views/battlegrounds.py:1163
 #, python-brace-format
 msgid "Battlegrounds Duos Tier {tier} Minions"
 msgstr ""
 
-#: web/views/battlegrounds.py:1160
+#: web/views/battlegrounds.py:1164
 #, python-brace-format
 msgid "Battlegrounds Duos Tier {tier} {type} Minions"
 msgstr ""
 
-#: web/views/battlegrounds.py:1180 web/views/battlegrounds.py:1218
+#: web/views/battlegrounds.py:1184 web/views/battlegrounds.py:1222
 msgid "Battlegrounds Minion"
 msgstr ""
 
-#: web/views/battlegrounds.py:1204
+#: web/views/battlegrounds.py:1208
 msgid "No matching minion found."
 msgstr ""
 
-#: web/views/battlegrounds.py:1323
+#: web/views/battlegrounds.py:1327
 msgid "Battlegrounds Timewarped Cards"
 msgstr "Cards da Distorção Temporal dos Campos de Batalha"
 
-#: web/views/battlegrounds.py:1325
+#: web/views/battlegrounds.py:1329
 msgid "Explore the Minions, Spells & Hero Powers available in each of the Timewarped Tavern shops"
 msgstr "Explore os Lacaios, Feitiços e Poderes Heroicos disponíveis em cada loja da Taverna da Distorção Temporal"
 
-#: web/views/battlegrounds.py:1706
+#: web/views/battlegrounds.py:1349 web/views/battlegrounds.py:1362
+msgid "No patch notes found."
+msgstr ""
+
+#: web/views/battlegrounds.py:1370
+#, python-brace-format
+msgid "Battlegrounds {version} Patch Notes"
+msgstr ""
+
+#: web/views/battlegrounds.py:1376
+#, python-brace-format
+msgid "See every Battlegrounds change in patch {version} at a glance, with before-and-after images of each minion, spell and hero power."
+msgstr ""
+
+#: web/views/battlegrounds.py:1827
 msgid "Battlegrounds Compositions"
 msgstr ""
 
-#: web/views/battlegrounds.py:1712 web/views/battlegrounds.py:1742
+#: web/views/battlegrounds.py:1833 web/views/battlegrounds.py:1863
 msgid "Battlegrounds Composition"
 msgstr ""
 
-#: web/views/battlegrounds.py:1735
+#: web/views/battlegrounds.py:1856
 msgid "No matching live or lingering composition found."
 msgstr ""
 
-#: web/views/battlegrounds.py:1737
+#: web/views/battlegrounds.py:1858
 msgid "No matching composition found."
 msgstr ""
 
-#: web/views/battlegrounds.py:1835
+#: web/views/battlegrounds.py:1956
 msgid "Battlegrounds Comp"
 msgstr ""
 
-#: web/views/battlegrounds.py:1854
+#: web/views/battlegrounds.py:1975
 msgid "No matching comp found."
 msgstr ""
 
-#: web/views/battlegrounds.py:1869
+#: web/views/battlegrounds.py:1990
 #, python-brace-format
 msgid "Season {season} Battlegrounds Comp"
 msgstr ""
 
-#: web/views/battlegrounds.py:1957
+#: web/views/battlegrounds.py:2078
 msgid "My Battlegrounds Stats"
 msgstr ""
 
