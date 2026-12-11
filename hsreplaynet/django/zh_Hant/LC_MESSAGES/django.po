@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: hsreplaynet\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 18:15+0000\n"
-"PO-Revision-Date: 2026-12-10 23:56\n"
+"POT-Creation-Date: 2026-12-11 01:40+0000\n"
+"PO-Revision-Date: 2026-12-11 03:40\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
@@ -582,32 +582,32 @@ msgstr "英雄戰場 Overlay"
 msgid "Get Tier7"
 msgstr "取得 Tier7"
 
-#: templates/footer.html:83 web/views/battlegrounds.py:487
+#: templates/footer.html:83 web/views/battlegrounds.py:488
 msgid "Battlegrounds Heroes"
 msgstr "英雄戰場英雄"
 
-#: templates/footer.html:84 web/views/battlegrounds.py:502
+#: templates/footer.html:84 web/views/battlegrounds.py:503
 msgid "Battlegrounds Comps"
 msgstr "英雄戰場陣容"
 
-#: templates/footer.html:85 web/views/battlegrounds.py:1029
-#: web/views/battlegrounds.py:1095
+#: templates/footer.html:85 web/views/battlegrounds.py:1030
+#: web/views/battlegrounds.py:1096
 msgid "Battlegrounds Minions"
 msgstr "英雄戰場手下"
 
-#: templates/footer.html:86 web/views/battlegrounds.py:678
+#: templates/footer.html:86 web/views/battlegrounds.py:679
 msgid "Battlegrounds Anomalies"
 msgstr ""
 
-#: templates/footer.html:87 web/views/battlegrounds.py:734
+#: templates/footer.html:87 web/views/battlegrounds.py:735
 msgid "Battlegrounds Quests"
 msgstr "英雄戰場任務"
 
-#: templates/footer.html:88 web/views/battlegrounds.py:615
+#: templates/footer.html:88 web/views/battlegrounds.py:616
 msgid "Battlegrounds Trinkets"
 msgstr "英雄戰場飾品"
 
-#: templates/footer.html:89 web/views/battlegrounds.py:786
+#: templates/footer.html:89 web/views/battlegrounds.py:787
 msgid "Battlegrounds Dark Gifts"
 msgstr "英雄戰場黑暗贈禮"
 
@@ -617,7 +617,7 @@ msgstr "英雄戰場時光扭曲"
 
 #: templates/footer.html:91
 msgid "Battlegrounds Patch Notes"
-msgstr ""
+msgstr "英雄戰場更新說明"
 
 #: templates/footer.html:97
 msgid "Support"
@@ -655,15 +655,15 @@ msgstr "這個重播已無法使用"
 msgid "Toggle navigation"
 msgstr "開啟/關閉導航工具列"
 
-#: templates/navigation.html:48 web/views/battlegrounds.py:175
-#: web/views/battlegrounds.py:400 web/views/battlegrounds.py:495
-#: web/views/battlegrounds.py:510 web/views/battlegrounds.py:622
-#: web/views/battlegrounds.py:685 web/views/battlegrounds.py:741
-#: web/views/battlegrounds.py:794 web/views/battlegrounds.py:804
-#: web/views/battlegrounds.py:820 web/views/battlegrounds.py:893
-#: web/views/battlegrounds.py:1033 web/views/battlegrounds.py:1082
-#: web/views/battlegrounds.py:1134 web/views/battlegrounds.py:1335
-#: web/views/battlegrounds.py:1398 web/views/battlegrounds.py:2006
+#: templates/navigation.html:48 web/views/battlegrounds.py:176
+#: web/views/battlegrounds.py:401 web/views/battlegrounds.py:496
+#: web/views/battlegrounds.py:511 web/views/battlegrounds.py:623
+#: web/views/battlegrounds.py:686 web/views/battlegrounds.py:742
+#: web/views/battlegrounds.py:795 web/views/battlegrounds.py:805
+#: web/views/battlegrounds.py:821 web/views/battlegrounds.py:894
+#: web/views/battlegrounds.py:1034 web/views/battlegrounds.py:1083
+#: web/views/battlegrounds.py:1135 web/views/battlegrounds.py:1336
+#: web/views/battlegrounds.py:1402 web/views/battlegrounds.py:2010
 msgid "Battlegrounds"
 msgstr "英雄戰場"
 
@@ -688,11 +688,11 @@ msgstr "隊伍"
 msgid "Downloads"
 msgstr "下載"
 
-#: templates/navigation.html:102 web/views/battlegrounds.py:176
+#: templates/navigation.html:102 web/views/battlegrounds.py:177
 msgid "Overlay"
 msgstr "Overlay"
 
-#: templates/navigation.html:113 web/views/battlegrounds.py:401
+#: templates/navigation.html:113 web/views/battlegrounds.py:402
 msgid "Tier7"
 msgstr "Tier7"
 
@@ -701,24 +701,24 @@ msgstr "Tier7"
 msgid "SALE!"
 msgstr "大特賣!"
 
-#: templates/navigation.html:132 web/views/battlegrounds.py:511
-#: web/views/battlegrounds.py:2015
+#: templates/navigation.html:132 web/views/battlegrounds.py:512
+#: web/views/battlegrounds.py:2019
 msgid "Comps"
 msgstr "陣容"
 
-#: templates/navigation.html:144 web/views/battlegrounds.py:623
+#: templates/navigation.html:144 web/views/battlegrounds.py:624
 msgid "Trinkets"
 msgstr "飾品"
 
-#: templates/navigation.html:157 web/views/battlegrounds.py:1336
+#: templates/navigation.html:157 web/views/battlegrounds.py:1337
 msgid "Timewarp"
 msgstr "時光扭曲"
 
-#: templates/navigation.html:170 web/views/battlegrounds.py:821
+#: templates/navigation.html:170 web/views/battlegrounds.py:822
 msgid "Darkmoon Prizes"
 msgstr "暗月獎品"
 
-#: templates/navigation.html:183 web/views/battlegrounds.py:742
+#: templates/navigation.html:183 web/views/battlegrounds.py:743
 msgid "Quests"
 msgstr "任務"
 
@@ -727,27 +727,27 @@ msgstr "任務"
 msgid "NEW"
 msgstr "新"
 
-#: templates/navigation.html:200 web/views/battlegrounds.py:795
+#: templates/navigation.html:200 web/views/battlegrounds.py:796
 msgid "Dark Gifts"
 msgstr "黑暗贈禮"
 
-#: templates/navigation.html:213 web/views/battlegrounds.py:686
+#: templates/navigation.html:213 web/views/battlegrounds.py:687
 msgid "Anomalies"
 msgstr "異象"
 
-#: templates/navigation.html:224 web/views/battlegrounds.py:496
-#: web/views/battlegrounds.py:902
+#: templates/navigation.html:224 web/views/battlegrounds.py:497
+#: web/views/battlegrounds.py:903
 msgid "Heroes"
 msgstr "英雄"
 
-#: templates/navigation.html:234 web/views/battlegrounds.py:1034
-#: web/views/battlegrounds.py:1093
+#: templates/navigation.html:234 web/views/battlegrounds.py:1035
+#: web/views/battlegrounds.py:1094
 msgid "Minions"
 msgstr "手下"
 
 #: templates/navigation.html:246
 msgid "Patch Notes"
-msgstr ""
+msgstr "更新說明"
 
 #: templates/navigation.html:257
 msgid "Trending"
@@ -1170,374 +1170,374 @@ msgstr ""
 msgid "Arenasmith - Draft Assistant for Hearthstone Arena"
 msgstr ""
 
-#: web/views/battlegrounds.py:108
+#: web/views/battlegrounds.py:109
 #, python-brace-format
 msgid "Season {number}"
 msgstr "賽季 {number}"
 
-#: web/views/battlegrounds.py:170
+#: web/views/battlegrounds.py:171
 msgid "Download Hearthstone Deck Tracker for Battlegrounds"
 msgstr "下載爐石戰記記牌器以使用戰棋模式"
 
-#: web/views/battlegrounds.py:187
+#: web/views/battlegrounds.py:188
 msgid "Is Hearthstone Deck Tracker free?"
 msgstr "Hearthstone Deck Tracker 是免費的嗎？"
 
-#: web/views/battlegrounds.py:189
+#: web/views/battlegrounds.py:190
 msgid "Yes, every Battlegrounds feature in the overlay is free and most have no limits. Tier7 features, which require our servers, can be used by anyone in two matches each week, for the entire match. Subscribers can use them in all their matches."
 msgstr "是的，overlay 中的每一項英雄戰場功能都是免費的，且大多沒有限制。需要我們伺服器支援的 Tier7 功能，任何人每週都能在兩場對戰中整場使用。訂閱者則可在全部對戰中使用。"
 
-#: web/views/battlegrounds.py:196
+#: web/views/battlegrounds.py:197
 msgid "Is Hearthstone Deck Tracker safe to use? Will I get banned?"
 msgstr "使用 Hearthstone Deck Tracker 安全嗎？我會被封鎖嗎？"
 
-#: web/views/battlegrounds.py:198
+#: web/views/battlegrounds.py:199
 msgid "Hearthstone Deck Tracker is fully compliant with Blizzard's policies. It only reads publicly available game log files, it never injects code or modifies the game client. Over 20 million players have used it safely since 2015."
 msgstr "Hearthstone Deck Tracker 完全符合暴雪的政策。它只讀取公開可用的遊戲日誌檔案，從不注入程式碼或修改遊戲客戶端。自 2015 年以來，已有超過 20 億人次中的超過 2000 萬名玩家安全地使用它。"
 
-#: web/views/battlegrounds.py:205
+#: web/views/battlegrounds.py:206
 msgid "What is Tier7?"
 msgstr "什麼是 Tier7？"
 
-#: web/views/battlegrounds.py:207
+#: web/views/battlegrounds.py:208
 msgid "Tier7 is a set of free features in Hearthstone Deck Tracker that use our servers to show you lobby-specific data while you play which you can use a limited number of times each week. This includes hero picking stats tailored to your lobby, curated comp guides, first place stats, and more."
 msgstr "Tier7 是 Hearthstone Deck Tracker 中一組免費功能，利用我們的伺服器在你遊玩時顯示特定大廳的資料，每週有使用次數限制。這包含依你大廳量身打造的英雄選擇統計、精選陣容攻略、第一名統計等更多內容。"
 
-#: web/views/battlegrounds.py:213
+#: web/views/battlegrounds.py:214
 msgid "Every player can use the Tier7 features in two matches each week, to limit the load on our servers. By supporting HSReplay.net with a subscription, you get to use it in all your matches!"
 msgstr "為了限制我們伺服器的負載，每位玩家每週可在兩場對戰中使用 Tier7 功能。透過訂閱支持 HSReplay.net，你就能在全部對戰中使用它！"
 
-#: web/views/battlegrounds.py:218
+#: web/views/battlegrounds.py:219
 msgid "Oh and: we named it before Hearthstone got a Tavern \"Tier 7\". We get the irony."
 msgstr "對了：我們在爐石戰記出現旅店「第 7 級」之前就取了這個名字。我們懂這其中的諷刺。"
 
-#: web/views/battlegrounds.py:223
+#: web/views/battlegrounds.py:224
 msgid "Does Hearthstone Deck Tracker support Duos?"
 msgstr "Hearthstone Deck Tracker 支援雙人模式嗎？"
 
-#: web/views/battlegrounds.py:225
+#: web/views/battlegrounds.py:226
 msgid "Yes! Almost every single feature works in Battlegrounds Duos just like you'd expect. Bob's Buddy is optimized for Duos just like for Solos and the Tavern Browser shows Duos minions when you're playing that mode. The website also features Duos checkboxes on most pages, so you can browse Hero pick rates or the Duos minions right here."
 msgstr "是的！幾乎每一項功能都如你預期般在英雄戰場雙人模式中運作。Bob's Buddy 像在單人模式一樣針對雙人模式進行優化，而旅店瀏覽器在你遊玩該模式時也會顯示雙人模式的手下。本網站在大多數頁面上也提供雙人模式的核取方塊，讓你可以在此瀏覽英雄選用率或雙人模式的手下。"
 
-#: web/views/battlegrounds.py:233
+#: web/views/battlegrounds.py:234
 msgid "Do I need an account to use Hearthstone Deck Tracker?"
 msgstr "使用 Hearthstone Deck Tracker 需要帳號嗎？"
 
-#: web/views/battlegrounds.py:235
+#: web/views/battlegrounds.py:236
 msgid "No account is required! Simply download and install, the overlay will start working automatically when you launch it alongside Hearthstone."
 msgstr "不需要帳號！只要下載並安裝，當你與爐石戰記一起啟動時，overlay 就會自動開始運作。"
 
-#: web/views/battlegrounds.py:241 web/views/battlegrounds.py:437
+#: web/views/battlegrounds.py:242 web/views/battlegrounds.py:438
 msgid "How often is the data updated?"
 msgstr "資料多久更新一次？"
 
-#: web/views/battlegrounds.py:243
+#: web/views/battlegrounds.py:244
 msgid "Our meta statistics update every hour with the latest games. New patch data is typically available within 2 hours of release, so you always have current information."
 msgstr "我們的 meta 統計每小時以最新對戰資料更新。新版本資料通常在發布後 2 小時內就能取得，因此你隨時都能掌握最新資訊。"
 
-#: web/views/battlegrounds.py:249
+#: web/views/battlegrounds.py:250
 msgid "Can I use the overlay on Mac?"
 msgstr "我可以在 Mac 上使用 overlay 嗎？"
 
-#: web/views/battlegrounds.py:251
+#: web/views/battlegrounds.py:252
 msgid "Yes! HSTracker is our companion app for macOS with most of the features, including Tier7."
 msgstr "可以！HSTracker 是我們適用於 macOS 的配套應用程式，具備大多數功能，包含 Tier7。"
 
-#: web/views/battlegrounds.py:256
+#: web/views/battlegrounds.py:257
 msgid "Do I need a powerful gaming PC to run Hearthstone Deck Tracker?"
 msgstr "執行 Hearthstone Deck Tracker 需要高效能的遊戲電腦嗎？"
 
-#: web/views/battlegrounds.py:258
+#: web/views/battlegrounds.py:259
 msgid "Not necessarily. We think Hearthstone Deck Tracker is the best choice for any PC: it takes advantage of extra performance headroom on powerful devices and especially in Battlegrounds, the overlay uses modern visuals. However, it's also fast and efficient on older devices."
 msgstr "不一定。我們認為 Hearthstone Deck Tracker 是任何電腦的最佳選擇：它能善用高效能裝置上多餘的效能空間，尤其在英雄戰場中，overlay 採用現代化視覺效果。不過，它在較舊的裝置上同樣快速且高效。"
 
-#: web/views/battlegrounds.py:265
+#: web/views/battlegrounds.py:266
 msgid "What makes Hearthstone Deck Tracker better than similar products?"
 msgstr "是什麼讓 Hearthstone Deck Tracker 優於同類產品？"
 
-#: web/views/battlegrounds.py:267
+#: web/views/battlegrounds.py:268
 msgid "Don't just ask us, try it out! Hearthstone Deck Tracker is a free, standalone download that we've been building in the open for over 10 years and does not contain any ads. It's run by a small team of independent developers and used by millions of players around the world, including most Battlegrounds streamers. We're pretty sure we have the most Battlegrounds data in the world, outside of Blizzard of course, and we make good use of it:"
 msgstr "別只聽我們說，親自試試看吧！Hearthstone Deck Tracker 是一款免費的獨立下載軟體，我們已公開開發超過 10 年，且不含任何廣告。它由一支獨立開發者的小團隊營運，並被全球數百萬名玩家使用，包含大多數的英雄戰場實況主。我們相當確定我們擁有全世界最多的英雄戰場資料，當然，暴雪除外，而且我們充分運用它："
 
-#: web/views/battlegrounds.py:275
+#: web/views/battlegrounds.py:276
 msgid "Instead of delivering raw numbers from a database, we sanity-check our data, dynamically filter it to match your lobby, and use stochastic methods to predict what we don't have. We're obsessed with data, and hope it shows!"
 msgstr "我們不是單純從資料庫提供原始數據，而是對資料進行合理性檢查，動態篩選以符合你的大廳，並使用隨機方法來預測我們沒有的資料。我們對資料非常著迷，希望你能感受到！"
 
-#: web/views/battlegrounds.py:280
+#: web/views/battlegrounds.py:281
 msgid "We've also spent an unreasonable amount of time integrating the overlay into the game the best way possible, getting out of your way when interacting with your friends list, the game menus or other critical game elements. This is something that no other tool does to the same degree."
 msgstr "我們也花了不合理的大量時間，以最好的方式將 overlay 整合進遊戲中，在你操作好友清單、遊戲選單或其他關鍵遊戲元素時會自動避開。這是其他專業工具都無法達到同等程度的功能。"
 
-#: web/views/battlegrounds.py:312
+#: web/views/battlegrounds.py:313
 msgid "Battleground Stats & Guides"
 msgstr "英雄戰場統計與攻略"
 
-#: web/views/battlegrounds.py:314
+#: web/views/battlegrounds.py:315
 msgid "Master Hearthstone Battlegrounds with data-driven insights. Explore hero tier lists, winning compositions, minion stats, and more!"
 msgstr "透過數據洞察精通爐石戰場。探索英雄階級列表、致勝陣容、手下統計等更多內容！"
 
-#: web/views/battlegrounds.py:390
+#: web/views/battlegrounds.py:391
 msgid "Level up your gameplay with Tier7's in-depth Battlegrounds statistics, including actionable information about the best heroes, compositions, minions, and more!"
 msgstr "透過 Tier7 深入的英雄戰場統計提升你的遊玩水準，包含關於最佳英雄、陣容、手下等可實際運用的資訊！"
 
-#: web/views/battlegrounds.py:411
+#: web/views/battlegrounds.py:412
 msgid "What benefits do I get with a subscription?"
 msgstr "訂閱能讓我獲得哪些好處？"
 
-#: web/views/battlegrounds.py:413
+#: web/views/battlegrounds.py:414
 msgid "As a subscriber, you can use Tier7 features in all the matches you play. This includes hero picking stats tailored to your lobby, curated comp guides, first place stats, and more. You also get exclusive access to global and personal stats on the website."
 msgstr "身為訂閱者，你可以在全部遊玩的對戰中使用 Tier7 功能。這包含依你大廳量身打造的英雄選擇統計、精選陣容攻略、第一名統計等更多內容。你還能獨家存取網站上的全球與個人統計。"
 
-#: web/views/battlegrounds.py:420
+#: web/views/battlegrounds.py:421
 msgid "Do I need to pay for Tier7?"
 msgstr "我需要付費才能使用 Tier7 嗎？"
 
-#: web/views/battlegrounds.py:422
+#: web/views/battlegrounds.py:423
 msgid "No, all in-game Tier7 features are available for free twice a week simply by playing with Hearthstone Deck Tracker. If you need more, you can subscribe."
 msgstr "不需要，只要使用 Hearthstone Deck Tracker 遊玩，全部遊戲內的 Tier7 功能每週都能免費使用兩次。如果你需要更多，可以選擇訂閱。"
 
-#: web/views/battlegrounds.py:428
+#: web/views/battlegrounds.py:429
 msgid "Do I need the Hearthstone Deck Tracker for web features?"
 msgstr "我需要 Hearthstone Deck Tracker 才能使用網站功能嗎？"
 
-#: web/views/battlegrounds.py:430
+#: web/views/battlegrounds.py:431
 msgid "Not necessarily. The global stats on the website work independently, however personal stats are only available with games played with Hearthstone Deck Tracker. The lobby-specific features, like hero picking stats and first place stats, always require the deck tracker."
 msgstr "不一定。網站上的全域統計可獨立運作，但個人統計僅在使用 Hearthstone Deck Tracker 進行的對戰中才會提供。而大廳相關的功能，例如英雄選擇統計與第一名統計，則一律需要 deck tracker。"
 
-#: web/views/battlegrounds.py:439
+#: web/views/battlegrounds.py:440
 msgid "Our meta statistics update every hour with the latest games. New patch data is typically available within 2 hours of release."
 msgstr "我們的環境數據每小時會根據最新對戰更新一次。新改版的數據通常會在發布後 2 小時內提供。"
 
-#: web/views/battlegrounds.py:444
+#: web/views/battlegrounds.py:445
 msgid "What MMR bracket should I be to benefit?"
 msgstr "我需要達到什麼 MMR 分段才能受益？"
 
-#: web/views/battlegrounds.py:446
+#: web/views/battlegrounds.py:447
 msgid "Tier7 helps players at all skill levels. Whether you're climbing from 2k or pushing for top 200, our data ensures you get relevant information for you."
 msgstr "Tier7 對所有技術水準的玩家都有幫助。無論你是從 2k 分開始爬分，還是衝擊前 200 名，我們的數據都能確保你獲得對你有用的相關資訊。"
 
-#: web/views/battlegrounds.py:452
+#: web/views/battlegrounds.py:453
 msgid "Is my account data secure?"
 msgstr "我的帳號資料安全嗎？"
 
-#: web/views/battlegrounds.py:454
+#: web/views/battlegrounds.py:455
 msgid "Absolutely. We use industry-standard encryption and never share your personal information. Your gameplay data is anonymized in our aggregated statistics."
 msgstr "當然安全。我們採用業界標準的加密技術，絕不分享你的個人資訊。你的遊戲資料在我們的彙整統計中都會進行匿名化處理。"
 
-#: web/views/battlegrounds.py:460
+#: web/views/battlegrounds.py:461
 msgid "Can I cancel the subscription anytime?"
 msgstr "我可以隨時取消訂閱嗎？"
 
-#: web/views/battlegrounds.py:462
+#: web/views/battlegrounds.py:463
 msgid "Yes! You can cancel your subscription at any time from your account settings. You'll continue to have access until the end of your billing period."
 msgstr "是的！你可以隨時在帳號設定中取消訂閱。在帳單週期結束前，你仍可繼續使用所有功能。"
 
-#: web/views/battlegrounds.py:480
+#: web/views/battlegrounds.py:481
 msgid "HSReplay.net Tier7 for Battlegrounds"
 msgstr "HSReplay.net Tier7 英雄戰場"
 
-#: web/views/battlegrounds.py:489
+#: web/views/battlegrounds.py:490
 msgid "Explore our Battlegrounds Hero Tier List and learn which hero is the best - powered by data from millions of games."
 msgstr ""
 
-#: web/views/battlegrounds.py:504
+#: web/views/battlegrounds.py:505
 msgid "Explore our Comps Tier List and learn which comp is the best - powered by JeefHS, Top BGs player."
 msgstr "探索我們的流派強度排行，看看哪個流派最強 - 由頂尖英雄戰場玩家 JeefHS 提供。"
 
-#: web/views/battlegrounds.py:519
+#: web/views/battlegrounds.py:520
 #, python-brace-format
 msgid "Battlegrounds Comps in Season {season}"
 msgstr "第 {season} 季英雄戰場流派"
 
-#: web/views/battlegrounds.py:617
+#: web/views/battlegrounds.py:618
 msgid "Explore our Battlegrounds Trinkets Tier List and learn which trinket is the best - powered by data from millions of games."
 msgstr ""
 
-#: web/views/battlegrounds.py:680
+#: web/views/battlegrounds.py:681
 msgid "Explore our Battlegrounds Anomalies List and learn which anomalies are more common - powered by data from millions of games."
 msgstr ""
 
-#: web/views/battlegrounds.py:736
+#: web/views/battlegrounds.py:737
 msgid "Explore our Battlegrounds Quests List and learn which quests are the best - powered by data from millions of games."
 msgstr ""
 
-#: web/views/battlegrounds.py:788
+#: web/views/battlegrounds.py:789
 msgid "Explore our Battlegrounds Dark Gifts List and learn which Dark Gifts are available in Hearthstone Battlegrounds."
 msgstr ""
 
-#: web/views/battlegrounds.py:801
+#: web/views/battlegrounds.py:802
 msgid "Battlegrounds Duos Heroes"
 msgstr ""
 
-#: web/views/battlegrounds.py:805
+#: web/views/battlegrounds.py:806
 msgid "Duos Heroes"
 msgstr ""
 
-#: web/views/battlegrounds.py:817
+#: web/views/battlegrounds.py:818
 msgid "Battlegrounds Darkmoon Prizes"
 msgstr ""
 
-#: web/views/battlegrounds.py:830
+#: web/views/battlegrounds.py:831
 msgid "Battlegrounds Hero"
 msgstr ""
 
-#: web/views/battlegrounds.py:860
+#: web/views/battlegrounds.py:861
 msgid "No matching hero found."
 msgstr ""
 
-#: web/views/battlegrounds.py:1021
+#: web/views/battlegrounds.py:1022
 msgid "Battlegrounds Duos Hero"
 msgstr ""
 
-#: web/views/battlegrounds.py:1064
+#: web/views/battlegrounds.py:1065
 msgid "Beast"
 msgstr "野獸"
 
-#: web/views/battlegrounds.py:1065
+#: web/views/battlegrounds.py:1066
 msgid "Demon"
 msgstr "惡魔"
 
-#: web/views/battlegrounds.py:1066
+#: web/views/battlegrounds.py:1067
 msgid "Dragon"
 msgstr "龍類"
 
-#: web/views/battlegrounds.py:1067
+#: web/views/battlegrounds.py:1068
 msgid "Elemental"
 msgstr "元素"
 
-#: web/views/battlegrounds.py:1068
+#: web/views/battlegrounds.py:1069
 msgid "Mech"
 msgstr "機械"
 
-#: web/views/battlegrounds.py:1069
+#: web/views/battlegrounds.py:1070
 msgid "Murloc"
 msgstr "魚人"
 
-#: web/views/battlegrounds.py:1070
+#: web/views/battlegrounds.py:1071
 msgid "Naga"
 msgstr "納迦"
 
-#: web/views/battlegrounds.py:1071
+#: web/views/battlegrounds.py:1072
 msgid "Pirate"
 msgstr "海盜"
 
-#: web/views/battlegrounds.py:1072
+#: web/views/battlegrounds.py:1073
 msgid "Quilboar"
 msgstr "野豬人"
 
-#: web/views/battlegrounds.py:1073
+#: web/views/battlegrounds.py:1074
 msgid "Undead"
 msgstr "不死族"
 
-#: web/views/battlegrounds.py:1074
+#: web/views/battlegrounds.py:1075
 msgid "Aberration"
 msgstr "變異怪"
 
-#: web/views/battlegrounds.py:1079 web/views/battlegrounds.py:1161
+#: web/views/battlegrounds.py:1080 web/views/battlegrounds.py:1162
 msgid "Battlegrounds Duos Minions"
 msgstr ""
 
-#: web/views/battlegrounds.py:1083 web/views/battlegrounds.py:1159
+#: web/views/battlegrounds.py:1084 web/views/battlegrounds.py:1160
 msgid "Duos Minions"
-msgstr ""
-
-#: web/views/battlegrounds.py:1096
-#, python-brace-format
-msgid "Battlegrounds {type} Minions"
 msgstr ""
 
 #: web/views/battlegrounds.py:1097
 #, python-brace-format
-msgid "Battlegrounds Tier {tier} Minions"
+msgid "Battlegrounds {type} Minions"
 msgstr ""
 
 #: web/views/battlegrounds.py:1098
 #, python-brace-format
+msgid "Battlegrounds Tier {tier} Minions"
+msgstr ""
+
+#: web/views/battlegrounds.py:1099
+#, python-brace-format
 msgid "Battlegrounds Tier {tier} {type} Minions"
 msgstr ""
 
-#: web/views/battlegrounds.py:1106
+#: web/views/battlegrounds.py:1107
 msgid "Invalid Tavern Tier."
 msgstr ""
 
-#: web/views/battlegrounds.py:1112
+#: web/views/battlegrounds.py:1113
 msgid "No matching minion type found."
-msgstr ""
-
-#: web/views/battlegrounds.py:1162
-#, python-brace-format
-msgid "Battlegrounds Duos {type} Minions"
 msgstr ""
 
 #: web/views/battlegrounds.py:1163
 #, python-brace-format
-msgid "Battlegrounds Duos Tier {tier} Minions"
+msgid "Battlegrounds Duos {type} Minions"
 msgstr ""
 
 #: web/views/battlegrounds.py:1164
 #, python-brace-format
+msgid "Battlegrounds Duos Tier {tier} Minions"
+msgstr ""
+
+#: web/views/battlegrounds.py:1165
+#, python-brace-format
 msgid "Battlegrounds Duos Tier {tier} {type} Minions"
 msgstr ""
 
-#: web/views/battlegrounds.py:1184 web/views/battlegrounds.py:1222
+#: web/views/battlegrounds.py:1185 web/views/battlegrounds.py:1223
 msgid "Battlegrounds Minion"
 msgstr ""
 
-#: web/views/battlegrounds.py:1208
+#: web/views/battlegrounds.py:1209
 msgid "No matching minion found."
 msgstr ""
 
-#: web/views/battlegrounds.py:1327
+#: web/views/battlegrounds.py:1328
 msgid "Battlegrounds Timewarped Cards"
 msgstr "英雄戰場時光扭曲卡牌"
 
-#: web/views/battlegrounds.py:1329
+#: web/views/battlegrounds.py:1330
 msgid "Explore the Minions, Spells & Hero Powers available in each of the Timewarped Tavern shops"
 msgstr "探索每間時光扭曲旅店商店中的手下、法術和英雄能力"
 
-#: web/views/battlegrounds.py:1349 web/views/battlegrounds.py:1362
+#: web/views/battlegrounds.py:1353 web/views/battlegrounds.py:1366
 msgid "No patch notes found."
-msgstr ""
+msgstr "找不到更新說明。"
 
-#: web/views/battlegrounds.py:1370
+#: web/views/battlegrounds.py:1374
 #, python-brace-format
 msgid "Battlegrounds {version} Patch Notes"
-msgstr ""
+msgstr "英雄戰場 {version} 更新說明"
 
-#: web/views/battlegrounds.py:1376
+#: web/views/battlegrounds.py:1380
 #, python-brace-format
 msgid "See every Battlegrounds change in patch {version} at a glance, with before-and-after images of each minion, spell and hero power."
-msgstr ""
+msgstr "一次掌握 {version} 版本英雄戰場的所有變動，每張手下、法術和英雄能力都附有改動前後的對照圖。"
 
-#: web/views/battlegrounds.py:1827
+#: web/views/battlegrounds.py:1831
 msgid "Battlegrounds Compositions"
 msgstr ""
 
-#: web/views/battlegrounds.py:1833 web/views/battlegrounds.py:1863
+#: web/views/battlegrounds.py:1837 web/views/battlegrounds.py:1867
 msgid "Battlegrounds Composition"
 msgstr ""
 
-#: web/views/battlegrounds.py:1856
+#: web/views/battlegrounds.py:1860
 msgid "No matching live or lingering composition found."
 msgstr ""
 
-#: web/views/battlegrounds.py:1858
+#: web/views/battlegrounds.py:1862
 msgid "No matching composition found."
 msgstr ""
 
-#: web/views/battlegrounds.py:1956
+#: web/views/battlegrounds.py:1960
 msgid "Battlegrounds Comp"
 msgstr ""
 
-#: web/views/battlegrounds.py:1975
+#: web/views/battlegrounds.py:1979
 msgid "No matching comp found."
 msgstr ""
 
-#: web/views/battlegrounds.py:1990
+#: web/views/battlegrounds.py:1994
 #, python-brace-format
 msgid "Season {season} Battlegrounds Comp"
 msgstr ""
 
-#: web/views/battlegrounds.py:2078
+#: web/views/battlegrounds.py:2082
 msgid "My Battlegrounds Stats"
 msgstr ""
 
