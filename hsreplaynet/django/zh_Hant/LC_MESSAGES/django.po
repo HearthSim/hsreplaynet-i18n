@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: hsreplaynet\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-12 01:40+0000\n"
-"PO-Revision-Date: 2026-12-12 15:40\n"
+"POT-Creation-Date: 2026-12-13 01:40+0000\n"
+"PO-Revision-Date: 2026-12-13 03:40\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
@@ -168,47 +168,47 @@ msgstr "變異怪"
 msgid "We could not open your payment methods. Please try again later."
 msgstr ""
 
-#: settings.py:496
+#: settings.py:498
 msgid "Full access to your HSReplay.net account"
 msgstr "完全存取你的HSReplay.net帳戶"
 
-#: settings.py:497
+#: settings.py:499
 msgid "Access information about your connected social accounts"
 msgstr "存取您的社交帳戶資訊"
 
-#: settings.py:498
+#: settings.py:500
 msgid "View your Hearthstone card collection"
 msgstr "檢視你的爐石卡片收藏"
 
-#: settings.py:499
+#: settings.py:501
 msgid "Upload your Hearthstone card collection to the site"
 msgstr "上傳你的爐石卡片收藏到網站"
 
-#: settings.py:500
+#: settings.py:502
 msgid "View your replays"
 msgstr "檢視你的重播"
 
-#: settings.py:501
+#: settings.py:503
 msgid "Update and delete your replays"
 msgstr "上傳和刪除你的重播"
 
-#: settings.py:502
+#: settings.py:504
 msgid "Access the Partner API"
 msgstr "存取夥伴API"
 
-#: settings.py:503
+#: settings.py:505
 msgid "Read access to the tournaments service"
 msgstr "存取賽事服務權限"
 
-#: settings.py:504
+#: settings.py:506
 msgid "Write access to the tournaments service"
 msgstr "寫入賽事服務權限"
 
-#: settings.py:505
+#: settings.py:507
 msgid "View your webhooks"
 msgstr "查看你的Webhooks"
 
-#: settings.py:506
+#: settings.py:508
 msgid "Create and delete webhooks on your behalf"
 msgstr "代表您創建和刪除 Webhooks"
 

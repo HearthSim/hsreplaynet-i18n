@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: hsreplaynet\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-12 01:40+0000\n"
-"PO-Revision-Date: 2026-12-12 15:40\n"
+"POT-Creation-Date: 2026-12-13 01:40+0000\n"
+"PO-Revision-Date: 2026-12-13 03:40\n"
 "Last-Translator: \n"
 "Language-Team: Russian\n"
 "Language: ru_RU\n"
@@ -168,47 +168,47 @@ msgstr "Аберрации"
 msgid "We could not open your payment methods. Please try again later."
 msgstr ""
 
-#: settings.py:496
+#: settings.py:498
 msgid "Full access to your HSReplay.net account"
 msgstr "Полный доступ к вашей учетной записи HSReplay.net"
 
-#: settings.py:497
+#: settings.py:499
 msgid "Access information about your connected social accounts"
 msgstr "Доступ к информации о ваших подключенных учетных записях в социальных сетях"
 
-#: settings.py:498
+#: settings.py:500
 msgid "View your Hearthstone card collection"
 msgstr "Просмотр вашей коллекции карт в Hearthstone"
 
-#: settings.py:499
+#: settings.py:501
 msgid "Upload your Hearthstone card collection to the site"
 msgstr "Загрузка вашей коллекции карт из Hearthstone на сайт"
 
-#: settings.py:500
+#: settings.py:502
 msgid "View your replays"
 msgstr "Просмотр ваших повторов"
 
-#: settings.py:501
+#: settings.py:503
 msgid "Update and delete your replays"
 msgstr "Изменение и удаление ваших повторов"
 
-#: settings.py:502
+#: settings.py:504
 msgid "Access the Partner API"
 msgstr "Доступ к партнерским API"
 
-#: settings.py:503
+#: settings.py:505
 msgid "Read access to the tournaments service"
 msgstr "Доступ на чтение к турнирным службам"
 
-#: settings.py:504
+#: settings.py:506
 msgid "Write access to the tournaments service"
 msgstr "Доступ на запись к турнирным службам"
 
-#: settings.py:505
+#: settings.py:507
 msgid "View your webhooks"
 msgstr "Просмотр ваших веб-хуков"
 
-#: settings.py:506
+#: settings.py:508
 msgid "Create and delete webhooks on your behalf"
 msgstr "Создавать и удалять веб-хуки от вашего имени"
 
