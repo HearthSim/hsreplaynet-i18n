@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: hsreplaynet\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-13 01:40+0000\n"
-"PO-Revision-Date: 2026-12-13 03:40\n"
+"PO-Revision-Date: 2026-12-14 15:40\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
 "Language: zh_CN\n"
@@ -1048,7 +1048,7 @@ msgstr "炉石传说竞技模式指南"
 
 #: web/views/arena.py:90
 msgid "Earn the crowd's favor in the Hearthstone Arena by exploring class rankings, card ratings, legendary groups, winning decks and arena guides."
-msgstr ""
+msgstr "探索职业排名、卡牌评分、传说团队、胜利套牌与竞技模式指南，在炉石传说竞技模式获得“人气大奖”。"
 
 #: web/views/arena.py:95
 msgid "Earn the crowd's favor in the Hearthstone Arena by exploring class rankings card ratings, legendary groups and winning decks."
@@ -1078,7 +1078,7 @@ msgstr "您可以免费试用 Arenasmith 十次，之后每周重置一次。您
 
 #: web/views/arenasmith.py:31
 msgid "Arenasmith is free for your first 10 drafts, then one draft every week. Those drafts include the ratings for Classes, Legendary Groups, card picks and redrafts, plus DoseofCoffee's Arena Guides. Subscribe to Premium or the Bundle to use Arenasmith in every draft. You can see how many free drafts you have left on the Arena screen in Hearthstone."
-msgstr ""
+msgstr "前10次竞技模式选牌可免费使用 Arenasmith，此后每周可免费使用1次。免费使用时，你可以查看职业、传说卡牌组合、选牌和重新选牌的评分，以及 DoseofCoffee 撰写的竞技模式指南。订阅会员或组合套餐，即可在每次选牌时使用 Arenasmith。你可以在《炉石传说》的竞技模式界面查看剩余的免费使用次数。"
 
 #: web/views/arenasmith.py:40
 msgid "What is Arenasmith?"
@@ -1118,7 +1118,7 @@ msgstr "Arenasmith 是否同时适用于普通竞技模式和地下竞技场？"
 
 #: web/views/arenasmith.py:78
 msgid "Yes! Arenasmith works in both Arena and Underground Arena drafts. As a free user, your free drafts are shared across the two modes."
-msgstr ""
+msgstr "是的！Arenasmith 支持普通竞技模式和地下竞技场的选牌。免费用户的免费使用次数由两个模式共用。"
 
 #: web/views/arenasmith.py:83
 msgid "How do I know if the Card Ratings are available for Arenasmith?"
@@ -1146,31 +1146,31 @@ msgstr "是的！macOS 用户可以通过 HSTracker 使用 Arenasmith。"
 
 #: web/views/arenasmith.py:110
 msgid "Who writes the Arena guides for HSReplay.net?"
-msgstr ""
+msgstr "HSReplay.net 的竞技模式指南由谁撰写？"
 
 #: web/views/arenasmith.py:112
 msgid "DoseofCoffee, a top-performing player on the Underground Arena leaderboards, with years of experience. You can watch him play Arena on Twitch and YouTube."
-msgstr ""
+msgstr "DoseofCoffee，他是一位经验丰富的玩家，多年来活跃在竞技模式，并在地下竞技场排行榜上名列前茅。你可以在 Twitch 和 YouTube 上观看他玩竞技场。"
 
 #: web/views/arenasmith.py:118
 msgid "Where can I read the Arena guides?"
-msgstr ""
+msgstr "在哪里可以查看竞技模式指南？"
 
 #: web/views/arenasmith.py:120
 msgid "In Hearthstone Deck Tracker, the guides appear in Arenasmith when you pick your Class and your Legendary Group, in both Arena and Underground Arena. You can also check them while drafting the rest of your deck by clicking the Guide icon in the top left. Premium subscribers can read every guide on HSReplay.net's Arena pages too."
-msgstr ""
+msgstr "在竞技模式和地下竞技场中选择职业和传说卡牌组合时，指南会显示在 Hearthstone Deck Tracker 的 Arenasmith 内嵌浮窗中。继续选牌时，也可以点击左上角的“指南”图标查看。会员订阅用户还可以在 HSReplay.net 的竞技模式页面阅读所有指南。"
 
 #: web/views/arenasmith.py:128
 msgid "How often are the Arena guides updated?"
-msgstr ""
+msgstr "竞技模式指南多久更新一次？"
 
 #: web/views/arenasmith.py:130
 msgid "Arena guides are regularly reviewed to ensure they are relevant and accurate. DoseofCoffee updates the guides for every new Arena season and patch. Each guide shows when it was last updated."
-msgstr ""
+msgstr "竞技模式指南会定期复核，确保内容准确并符合当前环境。每逢竞技模式开启新赛季或推出新补丁，DoseofCoffee 都会更新指南。每篇指南都标有最近一次更新的时间。"
 
 #: web/views/arenasmith.py:141
 msgid "Arenasmith is the free Hearthstone Arena draft assistant in HDT. Get data-backed ratings for every pick, plus Class and Legendary Group guides by DoseofCoffee."
-msgstr ""
+msgstr "Arenasmith 是 HDT 中免费的《炉石传说》竞技模式选牌助手。每次选牌时，你都可以查看基于数据的评分，还能阅读 DoseofCoffee 撰写的职业和传说卡牌组合指南。"
 
 #: web/views/arenasmith.py:145
 msgid "Pick the strongest cards in Arena with Arenasmith"
