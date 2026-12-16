@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: hsreplaynet\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-13 01:40+0000\n"
-"PO-Revision-Date: 2026-12-15 03:40\n"
+"POT-Creation-Date: 2026-12-16 01:40+0000\n"
+"PO-Revision-Date: 2026-12-16 03:40\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
@@ -166,6 +166,14 @@ msgstr "變異怪"
 
 #: billing/views.py:167
 msgid "We could not open your payment methods. Please try again later."
+msgstr ""
+
+#: decks/models.py:709
+msgid "Deck list is too small."
+msgstr "套牌清單太少。"
+
+#: decks/models.py:711
+msgid "Deck list contains uncollectible cards."
 msgstr ""
 
 #: settings.py:498
@@ -545,7 +553,7 @@ msgstr "與暴雪娛樂沒有任何關係。"
 msgid "Deck Tracker"
 msgstr "記牌器"
 
-#: templates/footer.html:69 templates/navigation.html:311
+#: templates/footer.html:69 templates/navigation.html:314
 #: web/views/premium.py:31
 msgid "Premium"
 msgstr "尊榮會員"
@@ -688,7 +696,7 @@ msgstr "強度列表"
 msgid "Parties"
 msgstr "隊伍"
 
-#: templates/navigation.html:95 templates/navigation.html:325
+#: templates/navigation.html:95 templates/navigation.html:328
 #: web/views/__init__.py:215
 msgid "Downloads"
 msgstr "下載"
@@ -702,7 +710,7 @@ msgid "Tier7"
 msgstr "Tier7"
 
 #: templates/navigation.html:116 templates/navigation.html:120
-#: templates/navigation.html:314 templates/navigation.html:317
+#: templates/navigation.html:317 templates/navigation.html:320
 msgid "SALE!"
 msgstr "大特賣!"
 
@@ -727,8 +735,8 @@ msgstr "暗月獎品"
 msgid "Quests"
 msgstr "任務"
 
-#: templates/navigation.html:186 templates/navigation.html:247
-#: templates/navigation.html:276 templates/navigation.html:294
+#: templates/navigation.html:186 templates/navigation.html:249
+#: templates/navigation.html:279 templates/navigation.html:297
 msgid "NEW"
 msgstr "新"
 
@@ -754,34 +762,34 @@ msgstr "手下"
 msgid "Patch Notes"
 msgstr "更新說明"
 
-#: templates/navigation.html:257 templates/navigation.html:263
+#: templates/navigation.html:260 templates/navigation.html:266
 msgid "Meta"
 msgstr "環境主流"
 
-#: templates/navigation.html:258
+#: templates/navigation.html:261
 msgid "Back soon!"
 msgstr "馬上回來"
 
-#: templates/navigation.html:274
+#: templates/navigation.html:277
 msgid "Decks"
 msgstr "牌組"
 
-#: templates/navigation.html:283 web/views/arena.py:74 web/views/cards.py:42
+#: templates/navigation.html:286 web/views/arena.py:74 web/views/cards.py:42
 #: web/views/cards.py:175
 msgid "Cards"
 msgstr "卡牌"
 
-#: templates/navigation.html:303 web/views/arena.py:25 web/views/arena.py:42
+#: templates/navigation.html:306 web/views/arena.py:25 web/views/arena.py:42
 #: web/views/arena.py:73 web/views/arena.py:100 web/views/arena.py:128
 msgid "Arena"
 msgstr "競技場"
 
-#: templates/navigation.html:356
+#: templates/navigation.html:359
 #, python-format
 msgid "View the latest card reveals for the next Hearthstone expansion: %(spoiler_set)s "
 msgstr ""
 
-#: templates/navigation.html:370
+#: templates/navigation.html:373
 msgid "We are currently updating this section for the latest Battlegrounds patch. You may temporarily encounter incomplete or delayed data."
 msgstr "我們正在依英雄戰場最新更新更改此頁面。你可能會暫時看到過時的東西。"
 
@@ -1696,28 +1704,20 @@ msgstr "我的套牌"
 msgid "Deck does not exist."
 msgstr "套牌不存在。"
 
-#: web/views/decks.py:206
-msgid "Deck list is too small."
-msgstr "套牌清單太少。"
-
-#: web/views/decks.py:209
-msgid "Deck list contains uncollectible cards."
-msgstr ""
-
-#: web/views/decks.py:230
+#: web/views/decks.py:229
 #, python-brace-format
 msgid "{name} stats and decklist. Import it: {deckstring}"
 msgstr "{name} 數據和套牌。 導入它: {deckstring}"
 
-#: web/views/decks.py:261
+#: web/views/decks.py:260
 msgid "Trending Hearthstone Decks"
 msgstr "趨勢中爐石套牌"
 
-#: web/views/decks.py:263
+#: web/views/decks.py:262
 msgid "Find the up-and-coming decks with rising popularity in Hearthstone for each class updated every single day."
 msgstr "看看每天最新最人氣的各職業套牌。"
 
-#: web/views/decks.py:269
+#: web/views/decks.py:268
 msgid "Trending Decks"
 msgstr ""
 

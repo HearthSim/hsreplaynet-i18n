@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: hsreplaynet\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-13 01:40+0000\n"
-"PO-Revision-Date: 2026-12-15 03:40\n"
+"POT-Creation-Date: 2026-12-16 01:40+0000\n"
+"PO-Revision-Date: 2026-12-16 03:40\n"
 "Last-Translator: \n"
 "Language-Team: Korean\n"
 "Language: ko_KR\n"
@@ -167,6 +167,14 @@ msgstr "돌연변이"
 #: billing/views.py:167
 msgid "We could not open your payment methods. Please try again later."
 msgstr ""
+
+#: decks/models.py:709
+msgid "Deck list is too small."
+msgstr "덱이 너무 작습니다."
+
+#: decks/models.py:711
+msgid "Deck list contains uncollectible cards."
+msgstr "덱 리스트에 수집 불가능한 카드가 포함되어 있습니다."
 
 #: settings.py:498
 msgid "Full access to your HSReplay.net account"
@@ -542,7 +550,7 @@ msgstr ""
 msgid "Deck Tracker"
 msgstr "덱 트래커"
 
-#: templates/footer.html:69 templates/navigation.html:311
+#: templates/footer.html:69 templates/navigation.html:314
 #: web/views/premium.py:31
 msgid "Premium"
 msgstr "프리미엄"
@@ -685,7 +693,7 @@ msgstr "티어 리스트"
 msgid "Parties"
 msgstr ""
 
-#: templates/navigation.html:95 templates/navigation.html:325
+#: templates/navigation.html:95 templates/navigation.html:328
 #: web/views/__init__.py:215
 msgid "Downloads"
 msgstr "다운로드"
@@ -699,7 +707,7 @@ msgid "Tier7"
 msgstr "티어7"
 
 #: templates/navigation.html:116 templates/navigation.html:120
-#: templates/navigation.html:314 templates/navigation.html:317
+#: templates/navigation.html:317 templates/navigation.html:320
 msgid "SALE!"
 msgstr "할인!"
 
@@ -724,8 +732,8 @@ msgstr ""
 msgid "Quests"
 msgstr "퀘스트"
 
-#: templates/navigation.html:186 templates/navigation.html:247
-#: templates/navigation.html:276 templates/navigation.html:294
+#: templates/navigation.html:186 templates/navigation.html:249
+#: templates/navigation.html:279 templates/navigation.html:297
 msgid "NEW"
 msgstr "신규"
 
@@ -751,34 +759,34 @@ msgstr "하수인"
 msgid "Patch Notes"
 msgstr "패치 노트"
 
-#: templates/navigation.html:257 templates/navigation.html:263
+#: templates/navigation.html:260 templates/navigation.html:266
 msgid "Meta"
 msgstr "최신메타"
 
-#: templates/navigation.html:258
+#: templates/navigation.html:261
 msgid "Back soon!"
 msgstr ""
 
-#: templates/navigation.html:274
+#: templates/navigation.html:277
 msgid "Decks"
 msgstr "덱"
 
-#: templates/navigation.html:283 web/views/arena.py:74 web/views/cards.py:42
+#: templates/navigation.html:286 web/views/arena.py:74 web/views/cards.py:42
 #: web/views/cards.py:175
 msgid "Cards"
 msgstr "카드목록"
 
-#: templates/navigation.html:303 web/views/arena.py:25 web/views/arena.py:42
+#: templates/navigation.html:306 web/views/arena.py:25 web/views/arena.py:42
 #: web/views/arena.py:73 web/views/arena.py:100 web/views/arena.py:128
 msgid "Arena"
 msgstr "투기장"
 
-#: templates/navigation.html:356
+#: templates/navigation.html:359
 #, python-format
 msgid "View the latest card reveals for the next Hearthstone expansion: %(spoiler_set)s "
 msgstr ""
 
-#: templates/navigation.html:370
+#: templates/navigation.html:373
 msgid "We are currently updating this section for the latest Battlegrounds patch. You may temporarily encounter incomplete or delayed data."
 msgstr ""
 
@@ -1693,28 +1701,20 @@ msgstr "내 덱"
 msgid "Deck does not exist."
 msgstr "덱이 존재하지 않습니다."
 
-#: web/views/decks.py:206
-msgid "Deck list is too small."
-msgstr "덱이 너무 작습니다."
-
-#: web/views/decks.py:209
-msgid "Deck list contains uncollectible cards."
-msgstr "덱 리스트에 수집 불가능한 카드가 포함되어 있습니다."
-
-#: web/views/decks.py:230
+#: web/views/decks.py:229
 #, python-brace-format
 msgid "{name} stats and decklist. Import it: {deckstring}"
 msgstr ""
 
-#: web/views/decks.py:261
+#: web/views/decks.py:260
 msgid "Trending Hearthstone Decks"
 msgstr "떠오르는 하스스톤 덱"
 
-#: web/views/decks.py:263
+#: web/views/decks.py:262
 msgid "Find the up-and-coming decks with rising popularity in Hearthstone for each class updated every single day."
 msgstr "매일 매일 업데이트되는 최신 인기 덱을 찾아보세요."
 
-#: web/views/decks.py:269
+#: web/views/decks.py:268
 msgid "Trending Decks"
 msgstr ""
 
