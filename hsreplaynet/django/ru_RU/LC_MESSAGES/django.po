@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: hsreplaynet\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-16 01:40+0000\n"
-"PO-Revision-Date: 2026-12-16 03:40\n"
+"POT-Creation-Date: 2026-12-17 01:40+0000\n"
+"PO-Revision-Date: 2026-12-17 03:40\n"
 "Last-Translator: \n"
 "Language-Team: Russian\n"
 "Language: ru_RU\n"
@@ -1669,54 +1669,62 @@ msgstr "Проверьте входящие! Мы отправили письм�
 msgid "Failed to save your email preferences. Please try again later!"
 msgstr "Не удалось сохранить параметры почтовых уведомлений. Попробуйте позже!"
 
-#: web/views/decks.py:48
+#: web/views/decks.py:49
 #, python-brace-format
 msgid "Best Hearthstone Decks - {month} {year}"
 msgstr ""
 
-#: web/views/decks.py:54
+#: web/views/decks.py:55
 msgid "Find popular Hearthstone decks for every class, card and game mode. Compare winrates and find the deck for you!"
 msgstr "Погрузитесь в Мету Hearthstone и найдите новые колоды, исходя из класса, используемых карт или режима игры. Проверьте их успешность и популярность в рейтинге."
 
-#: web/views/decks.py:62 web/views/decks.py:106 web/views/streamers.py:54
+#: web/views/decks.py:63 web/views/decks.py:107 web/views/streamers.py:54
 #: web/views/streamers.py:146
 msgid "Hearthstone Decks"
 msgstr "Колоды Hearthstone"
 
-#: web/views/decks.py:86
+#: web/views/decks.py:87
 #, python-brace-format
 msgid "Best {class} Decks - {month} {year} - Hearthstone"
 msgstr ""
 
-#: web/views/decks.py:95
+#: web/views/decks.py:96
 #, python-format
 msgid "Find popular %s decks for every card and Hearthstone game mode. Compare winrates and find the deck for you!"
 msgstr ""
 
-#: web/views/decks.py:127
+#: web/views/decks.py:128
 msgid "My Decks"
 msgstr "Мои колоды"
 
-#: web/views/decks.py:174
+#: web/views/decks.py:175
 msgid "Deck does not exist."
 msgstr "Колода не существует."
 
-#: web/views/decks.py:229
+#: web/views/decks.py:230
 #, python-brace-format
 msgid "{name} stats and decklist. Import it: {deckstring}"
 msgstr "Статистика и колоды {name}. Импортировать: {deckstring}"
 
-#: web/views/decks.py:260
+#: web/views/decks.py:261
 msgid "Trending Hearthstone Decks"
 msgstr "Набирающие популярность колоды"
 
-#: web/views/decks.py:262
+#: web/views/decks.py:263
 msgid "Find the up-and-coming decks with rising popularity in Hearthstone for each class updated every single day."
 msgstr "Здесь вы найдете многообещающие колоды с растущей популярностью для каждого класса. Список обновляется ежедневно."
 
-#: web/views/decks.py:268
+#: web/views/decks.py:269
 msgid "Trending Decks"
 msgstr "Популярные колоды"
+
+#: web/views/decks.py:278
+msgid "Hearthstone Deck Viewer"
+msgstr ""
+
+#: web/views/decks.py:279
+msgid "View and compare Hearthstone decks from their deck codes."
+msgstr ""
 
 #: web/views/mercenaries.py:60 web/views/mercenaries.py:75
 msgid "Mercenaries Collection"

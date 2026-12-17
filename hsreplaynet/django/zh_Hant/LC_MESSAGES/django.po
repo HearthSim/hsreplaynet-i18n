@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: hsreplaynet\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-16 01:40+0000\n"
-"PO-Revision-Date: 2026-12-16 03:40\n"
+"POT-Creation-Date: 2026-12-17 01:40+0000\n"
+"PO-Revision-Date: 2026-12-17 03:40\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
@@ -1672,53 +1672,61 @@ msgstr ""
 msgid "Failed to save your email preferences. Please try again later!"
 msgstr ""
 
-#: web/views/decks.py:48
+#: web/views/decks.py:49
 #, python-brace-format
 msgid "Best Hearthstone Decks - {month} {year}"
 msgstr ""
 
-#: web/views/decks.py:54
+#: web/views/decks.py:55
 msgid "Find popular Hearthstone decks for every class, card and game mode. Compare winrates and find the deck for you!"
 msgstr "看看每個職業、每張卡片、每個模式的最佳套牌。比較勝率，並找出最適合你的套牌!"
 
-#: web/views/decks.py:62 web/views/decks.py:106 web/views/streamers.py:54
+#: web/views/decks.py:63 web/views/decks.py:107 web/views/streamers.py:54
 #: web/views/streamers.py:146
 msgid "Hearthstone Decks"
 msgstr "爐石套牌"
 
-#: web/views/decks.py:86
+#: web/views/decks.py:87
 #, python-brace-format
 msgid "Best {class} Decks - {month} {year} - Hearthstone"
 msgstr ""
 
-#: web/views/decks.py:95
+#: web/views/decks.py:96
 #, python-format
 msgid "Find popular %s decks for every card and Hearthstone game mode. Compare winrates and find the deck for you!"
 msgstr ""
 
-#: web/views/decks.py:127
+#: web/views/decks.py:128
 msgid "My Decks"
 msgstr "我的套牌"
 
-#: web/views/decks.py:174
+#: web/views/decks.py:175
 msgid "Deck does not exist."
 msgstr "套牌不存在。"
 
-#: web/views/decks.py:229
+#: web/views/decks.py:230
 #, python-brace-format
 msgid "{name} stats and decklist. Import it: {deckstring}"
 msgstr "{name} 數據和套牌。 導入它: {deckstring}"
 
-#: web/views/decks.py:260
+#: web/views/decks.py:261
 msgid "Trending Hearthstone Decks"
 msgstr "趨勢中爐石套牌"
 
-#: web/views/decks.py:262
+#: web/views/decks.py:263
 msgid "Find the up-and-coming decks with rising popularity in Hearthstone for each class updated every single day."
 msgstr "看看每天最新最人氣的各職業套牌。"
 
-#: web/views/decks.py:268
+#: web/views/decks.py:269
 msgid "Trending Decks"
+msgstr ""
+
+#: web/views/decks.py:278
+msgid "Hearthstone Deck Viewer"
+msgstr ""
+
+#: web/views/decks.py:279
+msgid "View and compare Hearthstone decks from their deck codes."
 msgstr ""
 
 #: web/views/mercenaries.py:60 web/views/mercenaries.py:75
